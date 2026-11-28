@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** November 27, 2026  
-**Baseline:** Updated on November 27, 2026 — based on 68 items (sample size: 51).
+**Updated:** November 28, 2026  
+**Baseline:** Updated on November 28, 2026 — based on 106 items (sample size: 111).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (11-27) | Status |
+| Metric | Value (11-28) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.469** | Current value |
-| **🔴 AI Score** | 🤖 **0.585** | Current value |
-| **⚖️ Gap Index** | ⚖️ **−0.116** | AI is ahead |
-| **📊 CI95** | **[−0.671, +0.545]** | Inconclusive |
-| **⚡ Threshold Shifts** | **1** | Critical events detected |
-| **📈 Items Analyzed** | **68** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **51** | Axis-signal pairs |
+| **🟢 Humanity Score** | 🌐 **0.653** | Current value |
+| **🔴 AI Score** | 🤖 **0.589** | Current value |
+| **⚖️ Gap Index** | ⚖️ **+0.064** | Humanity is ahead |
+| **📊 CI95** | **[−0.445, +0.682]** | Inconclusive |
+| **⚡ Threshold Shifts** | **3** | Critical events detected |
+| **📈 Items Analyzed** | **106** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **111** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["18/11", "19/11", "20/11", "21/11", "22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11"]
-    y-axis "Gap" -0.222 --> 0.097
-    line [-0.122, -0.113, -0.113, -0.113, -0.113, -0.113, -0.003, -0.079, -0.079, -0.116]
+    x-axis ["19/11", "20/11", "21/11", "22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11"]
+    y-axis "Gap" -0.216 --> 0.164
+    line [-0.113, -0.113, -0.113, -0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 28/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
 | 27/11 | 23/11–29/11 | 0.585 | 0.469 | −0.116 | [−0.671, +0.545] | 68 | 51 | INTERIM |
 | 26/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 31 | 3 | INTERIM |
 | 25/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 4 | 1 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 21/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | INTERIM |
 | 20/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 603 | 422 | INTERIM |
 | 19/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 603 | 422 | INTERIM |
-| 18/11 | 16/11–22/11 | 0.811 | 0.689 | −0.122 | [−0.348, +0.171] | 453 | 323 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -82,7 +82,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 27/11 — AI 0.585 · Humanity 0.469 · Gap −0.116 · 68 / 51 items.
+> 📌 Interim (reference, not on chart): 28/11 — AI 0.589 · Humanity 0.653 · Gap +0.064 · 106 / 111 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
