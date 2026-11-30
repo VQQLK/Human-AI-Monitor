@@ -229,6 +229,13 @@ async function runCollection(env: Env, limit: number, maxPerSource: number, offs
 							return;
 						}
 
+						// Neuron budget guard: skip if daily limit reached
+						const callsToday = await getAiCallsToday(env);
+						if (callsToday >= MAX_AI_CALLS_PER_DAY) {
+							stats.errors.push("neuron_budget_exhausted: " + callsToday + "/" + MAX_AI_CALLS_PER_DAY);
+							return;
+						}
+
 						const text = (item.title + ". " + item.summary).slice(0, 800) + "\n /no_think";
 						const today = new Date().toISOString().split('T')[0];
 						const systemPrompt = src.kind === 'human' ? getHumanPrompt(today) : getAIPrompt(today);
@@ -241,6 +248,7 @@ async function runCollection(env: Env, limit: number, maxPerSource: number, offs
 						const parsed = validateParsed(parseAIResponse(ai));
 						if (!parsed) return;
 						stats.items_classified++;
+						await incrementAiCalls(env);
 
 						const itemDate = parsePubDate(item.pubDate);
 						if (item.url && item.url.length > 500) {
@@ -893,6 +901,29 @@ export const CRON_BATCH_META: Record<string, { batch: number; maxPerSource: numb
 export const SUBREQUEST_LIMIT = 50;
 export const EXTERNAL_LIMIT = 50;
 export const INTERNAL_LIMIT = 1000;
+
+// ── Neuron budget guard ──────────────────────────────────────
+// Cloudflare Workers AI Free Tier: 10,000 Neurons/day.
+// qwen3.8-27b: ~49.5 Neurons/call (500 input + 100 output tokens).
+// Hard cap at 180 calls/day = 8,910 Neurons (leaves 10% headroom).
+const MAX_AI_CALLS_PER_DAY = 180;
+const NEURONS_PER_CALL_EST = 50;
+
+async function getAiCallsToday(env: Env): Promise<number> {
+	const today = new Date().toISOString().slice(0, 10);
+	const row: any = await env.DB.prepare(
+		"SELECT calls FROM daily_ai_usage WHERE date = ?"
+	).bind(today).first();
+	return row?.calls ?? 0;
+}
+
+async function incrementAiCalls(env: Env, count: number = 1): Promise<void> {
+	const today = new Date().toISOString().slice(0, 10);
+	await env.DB.prepare(
+		"INSERT INTO daily_ai_usage (date, calls) VALUES (?, ?) " +
+		"ON CONFLICT(date) DO UPDATE SET calls = calls + ?"
+	).bind(today, count, count).run();
+}
 
 export const BATCH_MAX_SOURCES = Object.values(CRON_BATCH_META)
 	.reduce((s, m) => {
