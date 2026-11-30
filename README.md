@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** November 29, 2026  
-**Baseline:** Updated on November 29, 2026 — based on 106 items (sample size: 111).
+**Updated:** November 30, 2026  
+**Baseline:** Updated on November 30, 2026 — based on 119 items (sample size: 112).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (11-29) | Status |
+| Metric | Value (11-30) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.653** | Current value |
-| **🔴 AI Score** | 🤖 **0.589** | Current value |
-| **⚖️ Gap Index** | ⚖️ **+0.064** | Humanity is ahead |
-| **📊 CI95** | **[−0.445, +0.682]** | Inconclusive |
+| **🟢 Humanity Score** | 🌐 **0.652** | Current value |
+| **🔴 AI Score** | 🤖 **0.562** | Current value |
+| **⚖️ Gap Index** | ⚖️ **+0.090** | Humanity is ahead |
+| **📊 CI95** | **[−0.371, +0.601]** | Inconclusive |
 | **⚡ Threshold Shifts** | **3** | Critical events detected |
-| **📈 Items Analyzed** | **106** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **111** | Axis-signal pairs |
+| **📈 Items Analyzed** | **119** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **112** | Axis-signal pairs |
 
 </div>
 
@@ -34,10 +34,10 @@ and Humanity.**
 ```mermaid
 xychart-beta
     title "🟢 Humanity (bars) vs 🔴 AI (line) | History"
-    x-axis ["15/11", "22/11"]
+    x-axis ["15/11", "22/11", "29/11"]
     y-axis "Score" 0.400 --> 0.881
-    bar [0.811, 0.718]
-    line [0.814, 0.831]
+    bar [0.811, 0.718, 0.652]
+    line [0.814, 0.831, 0.562]
 ```
 
 #### 📉 Gap Index Dynamics (Humanity minus AI)
@@ -45,9 +45,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Gap Index | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["15/11", "22/11"]
+    x-axis ["15/11", "22/11", "29/11"]
     y-axis "Gap" -0.163 --> 0.250
-    line [-0.003, -0.113]
+    line [-0.003, -0.113, 0.090]
 ```
 
 #### 📅 Daily Gap trajectory
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["20/11", "21/11", "22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11"]
-    y-axis "Gap" -0.216 --> 0.164
-    line [-0.113, -0.113, -0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064]
+    x-axis ["21/11", "22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11 ●"]
+    y-axis "Gap" -0.216 --> 0.190
+    line [-0.113, -0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, 0.090]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 30/11 | 23/11–29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | FINAL ● |
 | 29/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
 | 28/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
 | 27/11 | 23/11–29/11 | 0.585 | 0.469 | −0.116 | [−0.671, +0.545] | 68 | 51 | INTERIM |
@@ -73,17 +74,14 @@ xychart-beta
 | 23/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL ● |
 | 22/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | INTERIM |
 | 21/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | INTERIM |
-| 20/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 603 | 422 | INTERIM |
 
 #### 📚 Historical Protocols
 
 | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|
+| 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | FINAL |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
-
-> 📌 Interim (reference, not on chart): 29/11 — AI 0.589 · Humanity 0.653 · Gap +0.064 · 106 / 111 items.
-> Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
 
@@ -92,6 +90,48 @@ xychart-beta
 ## Voices
 
 ### 🧠 Frontier Labs
+
+**Google — 2026-11-25**
+
+> Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
+
+— *[The Verge — AI](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent)*
+
+**Jensen Huang (Nvidia) — 2026-11-30**
+
+> Now Jensen Huang says Nvidia will get tough on AI export controls
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)*
+
+**Jensen Huang (Nvidia) — 2026-11-29**
+
+> Jensen Huang scheduled to testify before Congress this week
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)*
+
+**Microsoft — 2026-11-30**
+
+> Amazon launches AI office apps to challenge Microsoft and Google
+
+— *[The Verge — AI](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)*
+
+**Google — 2026-11-30**
+
+> Amazon launches AI office apps to challenge Microsoft and Google
+
+— *[The Verge — AI](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)*
+
+**Mistral AI — 2026-11-30**
+
+> Introducing Mistral Multimodal Embed
+
+— *[Mistral AI](https://mistral.ai/news/mistral-multimodal-embed/)*
+
+**Meta — 2026-11-23**
+
+> ers Are Using Meta’s Open-Weight AI Models to Transform Medicine
+
+— *[Meta AI Blog](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/)*
 
 **Jensen Huang (Nvidia) — 2026-11-25**
 
@@ -350,48 +390,6 @@ xychart-beta
 > Jensen Huang unlikely to return to Nvidia after scandal
 
 — *[CBS News — Technology](https://www.cbsnews.com/video/jensen-huang-unlikely-to-return-to-nvidia-after-scandal/)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Nvidia rejects Huang offer to return as CEO
-
-— *[The Hill — Policy](https://thehill.com/policy/technology/6227405-nvidia-jensen-huang-return-unlikely-affair-scandals/)*
-
-**Meta — 2026-11-18**
-
-> Meta Welcomes Loblaw as First Canadian Retail Partner to Muse
-
-— *[Meta AI Blog](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/)*
-
-**OpenAI — 2026-11-17**
-
-> Introducing GPT-6.2 Astra and Sol
-
-— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-astra-sol)*
-
-**OpenAI — 2026-11-18**
-
-> Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT
-
-— *[OpenAI Blog](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership)*
-
-**OpenAI — 2026-11-17**
-
-> Introducing ChatGPT for Sales
-
-— *[OpenAI Blog](https://openai.com/index/introducing-chatgpt-for-sales)*
-
-**Jensen Huang (Nvidia) — 2026-11-17**
-
-> Jensen Huang | AI rainmaker meets his Waterloo
-
-— *[The Hindu — International](https://www.thehindu.com/sci-tech/technology/jensen-huang-ai-rainmaker-meets-his-waterloo/article71702817.ece)*
-
-**Nvidia — 2026-11-17**
-
-> U.S. blocks China’s remote access to AI chips after Nvidia scandal; China slams move
-
-— *[The Hindu — International](https://www.thehindu.com/news/international/us-blocks-chinas-remote-access-to-ai-chips-after-nvidia-scandal-china-slams-move/article71711869.ece)*
 
 ## What is this
 
