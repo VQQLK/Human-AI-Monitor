@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** November 30, 2026  
-**Baseline:** Updated on November 30, 2026 — based on 8 items (sample size: 1).
+**Updated:** December 1, 2026  
+**Baseline:** Updated on December 1, 2026 — based on 37 items (sample size: 5).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (11-30) | Status |
+| Metric | Value (12-01) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.499** | Current value |
-| **🔴 AI Score** | 🤖 **0.506** | Current value |
-| **⚖️ Gap Index** | ⚖️ **−0.006** | Balanced |
-| **📊 CI95** | **[−0.921, +0.921]** | Inconclusive |
+| **🟢 Humanity Score** | 🌐 **0.497** | Current value |
+| **🔴 AI Score** | 🤖 **0.546** | Current value |
+| **⚖️ Gap Index** | ⚖️ **−0.049** | Balanced |
+| **📊 CI95** | **[−0.835, +0.761]** | Inconclusive |
 | **⚡ Threshold Shifts** | **0** | No critical events |
-| **📈 Items Analyzed** | **8** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **1** | Axis-signal pairs |
+| **📈 Items Analyzed** | **37** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **5** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["21/11", "22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11"]
+    x-axis ["22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12"]
     y-axis "Gap" -0.216 --> 0.164
-    line [-0.113, -0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006]
+    line [-0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006, -0.049]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | INTERIM |
 | 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | INTERIM |
 | 29/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
 | 28/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 24/11 | 23/11–29/11 | 0.503 | 0.500 | −0.003 | [−0.917, +0.921] | 0 | 0 | INTERIM |
 | 23/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL ● |
 | 22/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | INTERIM |
-| 21/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -83,7 +83,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 30/11 — AI 0.506 · Humanity 0.499 · Gap −0.006 · 8 / 1 items.
+> 📌 Interim (reference, not on chart): 01/12 — AI 0.546 · Humanity 0.497 · Gap −0.049 · 37 / 5 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -93,6 +93,18 @@ xychart-beta
 ## Voices
 
 ### 🧠 Frontier Labs
+
+**Nvidia — 2026-12-01**
+
+> Nvidia reveals AI servers designed for SpaceX satellites that will launch next year
+
+— *[The Verge — AI](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)*
+
+**OpenAI — 2026-11-30**
+
+> OpenAI countersues Apple for allegedly stealing trade secrets
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)*
 
 **Google — 2026-11-25**
 
@@ -381,18 +393,6 @@ xychart-beta
 > Nvidia’s Strong Results Do Little to Settle Questions About Its Future
 
 — *[WSJ — World News](https://www.wsj.com/world/nvidias-strong-results-do-little-to-settle-questions-about-its-future-d1ba999d?mod=rss_worldnews)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Can Nvidia bounce back from Jensen Huang's scandal?
-
-— *[CBS News — Technology](https://www.cbsnews.com/video/can-nvidia-bounce-back-from-jensen-huangs-scandal/)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Jensen Huang unlikely to return to Nvidia after scandal
-
-— *[CBS News — Technology](https://www.cbsnews.com/video/jensen-huang-unlikely-to-return-to-nvidia-after-scandal/)*
 
 ## What is this
 
