@@ -7,22 +7,22 @@
 
 ## 📊 Текущее состояние развития
 
-**Обновлено:** 2 декабря 2026  
-**Базовая линия:** Обновлено 2 декабря 2026 — на основе 76 элементов (размер выборки: 54).
+**Обновлено:** 3 декабря 2026  
+**Базовая линия:** Обновлено 3 декабря 2026 — на основе 113 элементов (размер выборки: 109).
 
 ### 🌍 Индекс разрыва Human–AI (Достижения vs Прогресс)
 
 <div align="center">
 
-| Метрика | Значение (02.12) | Статус |
+| Метрика | Значение (03.12) | Статус |
 |:---|:---:|:---:|
-| **🟢 Оценка Человечества** | 🌐 **0.446** | Текущее значение |
-| **🔴 Оценка ИИ** | 🤖 **0.549** | Текущее значение |
-| **⚖️ Индекс разрыва** | ⚖️ **−0.103** | ИИ впереди |
-| **📊 CI95** | **[−0.620, +0.431]** | Неопределённо |
-| **⚡ Ключевых сдвигов** | **0** | Критических событий нет |
-| **📈 Анализированных событий** | **76** | Недельная выборка |
-| **🔬 Размер выборки (байесовский)** | **54** | Пары «ось-сигнал» |
+| **🟢 Оценка Человечества** | 🌐 **0.569** | Текущее значение |
+| **🔴 Оценка ИИ** | 🤖 **0.547** | Текущее значение |
+| **⚖️ Индекс разрыва** | ⚖️ **+0.023** | Сбалансировано |
+| **📊 CI95** | **[−0.461, +0.534]** | Неопределённо |
+| **⚡ Ключевых сдвигов** | **1** | Обнаружены критические события |
+| **📈 Анализированных событий** | **113** | Недельная выборка |
+| **🔬 Размер выборки (байесовский)** | **109** | Пары «ось-сигнал» |
 
 </div>
 
@@ -54,15 +54,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Ежедневный разрыв | Положительный = Человечество впереди, Отрицательный = ИИ впереди"
-    x-axis ["23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12"]
+    x-axis ["24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12"]
     y-axis "Разрыв" -0.216 --> 0.164
-    line [-0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006, -0.049, -0.103]
+    line [-0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006, -0.049, -0.103, 0.023]
 ```
 
 > ● = итог недели (FINAL, закрытая неделя); остальные точки — накопление (INTERIM). Смена недели между соседними датами не является суточным изменением.
 
 | Дата | Неделя | ИИ | Человечество | Разрыв | CI95 | Элементов | Выборка | Тип |
 |---|---|---|---|---|---|---|---|---|
+| 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | ПРОМЕЖУТОЧНЫЙ |
 | 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | ПРОМЕЖУТОЧНЫЙ |
 | 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | ПРОМЕЖУТОЧНЫЙ |
 | 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | ПРОМЕЖУТОЧНЫЙ |
@@ -72,7 +73,6 @@ xychart-beta
 | 26/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 31 | 3 | ПРОМЕЖУТОЧНЫЙ |
 | 25/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 4 | 1 | ПРОМЕЖУТОЧНЫЙ |
 | 24/11 | 23/11–29/11 | 0.503 | 0.500 | −0.003 | [−0.917, +0.921] | 0 | 0 | ПРОМЕЖУТОЧНЫЙ |
-| 23/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | ФИНАЛЬНЫЙ ● |
 
 #### 📚 История протоколов
 
@@ -82,7 +82,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | ФИНАЛЬНЫЙ |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | ФИНАЛЬНЫЙ |
 
-> 📌 Промежуточный протокол (справочно, не на графике): 02/12 — ИИ 0.549 · Человечество 0.446 · Разрыв −0.103 · 76 / 54 items.
+> 📌 Промежуточный протокол (справочно, не на графике): 03/12 — ИИ 0.547 · Человечество 0.569 · Разрыв +0.023 · 113 / 109 items.
 > Последняя точка — ПРОМЕЖУТОЧНАЯ, будет заменена ФИНАЛЬНОЙ в понедельник.
 
 ---
@@ -91,27 +91,7 @@ xychart-beta
 
 ## Мнения
 
-### 🧪 Исследователи ИИ
-
-**Paul Christiano (Alignment Research Center (ARC)) — 2026-11-13**
-
-> Paul Christiano: most likely reason you will die is an AI accident
-
-— *[Fast Company](https://www.fastcompany.com/91642227/openai-board-member-terrifying-prediction-you-will-die-from-ai-accident-chatgpt)*
-
 ### 🧠 Ведущие Лаборатории ИИ
-
-**Elon Musk (xAI, Tesla, SpaceX) — 2026-10-24**
-
-> Speed restrictions on Musk's Starlink lifted in Ukraine, defense ministry says
-
-— *[Axios](https://www.axios.com/2026/10/24/musk-ukraine-starlink-starshield-speed)*
-
-**Elon Musk (xAI, Tesla, SpaceX) — 2026-10-24**
-
-> Musk says SpaceX did restrict Starlink, as Ukraine says the tech has been restored
-
-— *[NPR — World](https://www.npr.org/2026/10/24/nx-s1-6015482/ukraine-starlink-working-after-disruptions)*
 
 **Jensen Huang (Nvidia) — 2026-12-02**
 
@@ -137,23 +117,11 @@ xychart-beta
 
 — *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)*
 
-**Google — 2026-11-25**
-
-> Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
-
-— *[The Verge — AI](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent)*
-
 **Jensen Huang (Nvidia) — 2026-11-30**
 
 > Now Jensen Huang says Nvidia will get tough on AI export controls
 
 — *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)*
-
-**Jensen Huang (Nvidia) — 2026-11-29**
-
-> Jensen Huang scheduled to testify before Congress this week
-
-— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)*
 
 **Microsoft — 2026-11-30**
 
@@ -173,23 +141,11 @@ xychart-beta
 
 — *[Mistral AI](https://mistral.ai/news/mistral-multimodal-embed/)*
 
-**Meta — 2026-11-23**
+**Jensen Huang (Nvidia) — 2026-11-29**
 
-> ers Are Using Meta’s Open-Weight AI Models to Transform Medicine
+> Jensen Huang scheduled to testify before Congress this week
 
-— *[Meta AI Blog](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/)*
-
-**Jensen Huang (Nvidia) — 2026-11-25**
-
-> Republican wants FBI and CIA answers before questioning Nvidia chief
-
-— *[NPR — World](https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation)*
-
-**Nvidia — 2026-11-23**
-
-> 2028 Democrats say Nvidia news is another example of corruption in government
-
-— *[Politico — Politics](https://www.politico.com/news/2026/11/23/democrats-2028-nvidia-trump-corruption-message-01181056)*
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)*
 
 **Meta — 2026-11-26**
 
@@ -197,17 +153,17 @@ xychart-beta
 
 — *[Hugging Face Blog](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)*
 
-**Perplexity AI — 2026-11-22**
+**Google — 2026-11-25**
 
-> Perplexity and Intelligence
+> Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
 
-— *[OpenAI Blog](https://openai.com/index/perplexity-and-intelligence)*
+— *[The Verge — AI](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent)*
 
-**OpenAI — 2026-11-23**
+**Jensen Huang (Nvidia) — 2026-11-25**
 
-> OpenAI and Cisco introduce Shirudo
+> Republican wants FBI and CIA answers before questioning Nvidia chief
 
-— *[OpenAI Blog](https://openai.com/index/introducing-shirudo)*
+— *[NPR — World](https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation)*
 
 **OpenAI — 2026-11-24**
 
@@ -226,174 +182,6 @@ xychart-beta
 > GPT-6 models demonstrate intrinsic protein-design capabilities
 
 — *[OpenAI Blog](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)*
-
-**Nvidia — 2026-11-19**
-
-> Nvidia Is the Central Bank to AI’s Circular Economy. See Where the Money Goes.
-
-— *[WSJ — Tech](https://www.wsj.com/finance/stocks/nvidia-is-the-central-bank-to-ais-circular-economy-see-where-the-money-goes-da480b61?mod=rss_Technology)*
-
-**OpenAI — 2026-11-19**
-
-> Anthropic vs. OpenAI: The Financial Metrics Behind the AI Battle
-
-— *[WSJ — Tech](https://www.wsj.com/tech/ai/anthropic-vs-openai-the-financial-metrics-behind-the-ai-battle-4f5b90c0?mod=rss_Technology)*
-
-**Jensen Huang (Nvidia) — 2026-11-19**
-
-> Uber Co-Founder Kalanick Teases Protest at Nvidia as Calls for Huang’s Return Continue
-
-— *[WSJ — Tech](https://www.wsj.com/tech/ai/uber-co-founder-kalanick-teases-protest-at-nvidia-as-calls-for-huangs-return-continue-37c4f635?mod=rss_Technology)*
-
-**Jensen Huang (Nvidia) — 2026-11-19**
-
-> The Morning Risk Report: The Jensen Huang Saga Has Reinvigorated Washington’s China Hawks
-
-— *[WSJ — Tech](https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-the-jensen-huang-saga-has-reinvigorated-washingtons-china-hawks-00536beb?mod=rss_Technology)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia created a weird bit of intrigue by not filing a routine SEC report
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/)*
-
-**Satya Nadella (Microsoft) — 2026-11-18**
-
-> Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/)*
-
-**Satya Nadella (Microsoft) — 2026-11-18**
-
-> Satya Nadella predicts AI agents will reshuffle the economics of the web
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/)*
-
-**Satya Nadella (Microsoft) — 2026-11-19**
-
-> Microsoft CEO Satya Nadella explains why he asked 60K employees to quit
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/)*
-
-**Elon Musk (xAI, Tesla, SpaceX) — 2026-11-18**
-
-> Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/)*
-
-**Satya Nadella (Microsoft) — 2026-11-18**
-
-> Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/)*
-
-**Google — 2026-11-19**
-
-> [AINews] Gemini 4 Neon: GDM's Opus/Sol Contender
-
-— *[Latent Space](https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/)*
-
-**Nvidia — 2026-11-19**
-
-> Wall Street Pledged $500 Billion for Nvidia. Not a Dollar Has Been Deployed.
-
-— *[WSJ — World News](https://www.wsj.com/world/wall-street-pledged-500-billion-for-nvidia-not-a-dollar-has-been-deployed-6bee9560?mod=rss_worldnews)*
-
-**Meta — 2026-11-19**
-
-> Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness
-
-— *[Meta AI Blog](https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/)*
-
-**Google — 2026-11-18**
-
-> Introducing Gemini 4 Neon
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/introducing-gemini-4-neon/)*
-
-**OpenAI — 2026-11-18**
-
-> Advancing chip design with OpenAI models
-
-— *[OpenAI Blog](https://openai.com/index/advancing-chip-design-with-our-models)*
-
-**OpenAI — 2026-11-18**
-
-> How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/sumitomo-life)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang
-
-— *[NPR — World](https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia Results Show AI Demand Remains Robust
-
-— *[WSJ — Tech](https://www.wsj.com/cio-journal/nvidia-results-show-ai-demand-remains-robust-927869f4?mod=rss_Technology)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia’s Strong Fundamentals Give New CEO a Much-Needed Tailwind
-
-— *[WSJ — Tech](https://www.wsj.com/business/nvidias-strong-fundamentals-give-new-ceo-a-much-needed-tailwind-65859856?mod=rss_Technology)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Nvidia Reports Faster Growth, Says Jensen Huang Won’t Return as CEO
-
-— *[WSJ — Tech](https://www.wsj.com/tech/ai/nvidia-nvda-3q-2027-earnings-report-stock-6e642303?mod=rss_Technology)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia’s Interim CEO Has a Tough Challenge: Keep the Growth, Leave the Baggage
-
-— *[WSJ — Tech](https://www.wsj.com/tech/ai/nvidias-interim-ceo-has-a-tough-challenge-keep-the-growth-leave-the-baggage-6ff55c85?mod=rss_Technology)*
-
-**Google — 2026-11-17**
-
-> Amazon and Google will together own nearly 30% of Anthropic after its IPO
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/)*
-
-**Jensen Huang (Nvidia) — 2026-11-17**
-
-> Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/)*
-
-**Jensen Huang (Nvidia) — 2026-11-17**
-
-> SEC reportedly investigating Nvidia amid Huang exit
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/)*
-
-**Jensen Huang (Nvidia) — 2026-11-17**
-
-> Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/)*
-
-**Jensen Huang (Nvidia) — 2026-11-17**
-
-> Nvidia is abandoning China after Jensen Huang’s ouster
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/)*
 
 ## Что это
 
