@@ -1863,7 +1863,7 @@ export default {
 		const isMonday = dayOfWeek === 1;
 		const isFriday = dayOfWeek === 5;
 
-		ctx.waitUntil((async () => {
+		try {
 			const collectResult = await runCollection(env, cfg.limit, cfg.maxPerSource, cfg.offset);
 			console.log("[cron] collected: " + JSON.stringify(collectResult));
 
@@ -1895,6 +1895,15 @@ export default {
 					await runCollectionCycle(env, ctx, cfg.batch, false, new Date(event.scheduledTime).toISOString());
 				}
 			}
-		})());
+		} catch (e) {
+			console.error("[cron] scheduled() failed:", e);
+			try {
+				await env.DB.prepare(
+					`INSERT INTO cron_drift_events (cron_expr, sources_count, metadata) VALUES (?, ?, ?)`
+				).bind(event.cron, SOURCES.length, JSON.stringify({ reason: "scheduled_failed", error: String(e) })).run();
+			} catch (dbErr) {
+				console.error("[cron] failed to record error:", dbErr);
+			}
+		}
 	},
 };
