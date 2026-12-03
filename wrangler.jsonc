@@ -26,5 +26,5 @@
 			"0 16 * * *"
 		]
 	},
-	"vars": { "CLASSIFIER_MODEL": "@cf/qwen/qwen3-30b-a3b-fp8" }
+	"vars": { "CLASSIFIER_MODEL": "@cf/qwen/qwen3.8-27b" }
 }
