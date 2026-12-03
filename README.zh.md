@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月1日  
-**基线：** 2026年12月1日更新 — 基于 37 个项目（样本量：5）。
+**更新:** 2026年12月2日  
+**基线：** 2026年12月2日更新 — 基于 76 个项目（样本量：54）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-01) | 状态 |
+| 指标 | 数值 (12-02) | 状态 |
 |:---|:---:|:---:|
-| **🟢 人类得分** | 🌐 **0.497** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.546** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **−0.049** | 均衡 |
-| **📊 CI95** | **[−0.835, +0.761]** | 不确定 |
+| **🟢 人类得分** | 🌐 **0.446** | 当前值 |
+| **🔴 人工智能得分** | 🤖 **0.549** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **−0.103** | 人工智能领先 |
+| **📊 CI95** | **[−0.620, +0.431]** | 不确定 |
 | **⚡ 阈值变化** | **0** | 无关键事件 |
-| **📈 分析项目** | **37** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **5** | 轴-信号对 |
+| **📈 分析项目** | **76** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **54** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["22/11", "23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12"]
+    x-axis ["23/11 ●", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12"]
     y-axis "差距" -0.216 --> 0.164
-    line [-0.113, -0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006, -0.049]
+    line [-0.113, -0.003, -0.079, -0.079, -0.116, 0.064, 0.064, -0.006, -0.049, -0.103]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | 临时版 |
 | 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | 临时版 |
 | 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | 临时版 |
 | 29/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | 临时版 |
@@ -74,7 +75,6 @@ xychart-beta
 | 25/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 4 | 1 | 临时版 |
 | 24/11 | 23/11–29/11 | 0.503 | 0.500 | −0.003 | [−0.917, +0.921] | 0 | 0 | 临时版 |
 | 23/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 ● |
-| 22/11 | 16/11–22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 临时版 |
 
 #### 📚 协议历史
 
@@ -84,7 +84,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：01/12 — AI 0.546 · 人类 0.497 · 差距 −0.049 · 37 / 5 items.
+> 📌 临时协议（仅供参考，不在图表上）：02/12 — AI 0.549 · 人类 0.446 · 差距 −0.103 · 76 / 54 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -93,7 +93,39 @@ xychart-beta
 
 ## 声音
 
+### 🧪 AI研究人员
+
+**Paul Christiano (Alignment Research Center (ARC)) — 2026-11-13**
+
+> Paul Christiano: most likely reason you will die is an AI accident
+
+— *[Fast Company](https://www.fastcompany.com/91642227/openai-board-member-terrifying-prediction-you-will-die-from-ai-accident-chatgpt)*
+
 ### 🧠 前沿实验室
+
+**Elon Musk (xAI, Tesla, SpaceX) — 2026-10-24**
+
+> Speed restrictions on Musk's Starlink lifted in Ukraine, defense ministry says
+
+— *[Axios](https://www.axios.com/2026/10/24/musk-ukraine-starlink-starshield-speed)*
+
+**Elon Musk (xAI, Tesla, SpaceX) — 2026-10-24**
+
+> Musk says SpaceX did restrict Starlink, as Ukraine says the tech has been restored
+
+— *[NPR — World](https://www.npr.org/2026/10/24/nx-s1-6015482/ukraine-starlink-working-after-disruptions)*
+
+**Jensen Huang (Nvidia) — 2026-12-02**
+
+> Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett
+
+— *[NPR — World](https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader)*
+
+**Jensen Huang (Nvidia) — 2026-12-02**
+
+> Huang’s Maybach misstep
+
+— *[Politico — Politics](https://www.politico.com/video/2026/12/02/huangs-maybach-misstep-2242796)*
 
 **Nvidia — 2026-12-01**
 
@@ -364,36 +396,6 @@ xychart-beta
 > Nvidia is abandoning China after Jensen Huang’s ouster
 
 — *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia clarifies when it will — and won’t —keep financing neoclouds
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/)*
-
-**Jensen Huang (Nvidia) — 2026-11-18**
-
-> Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia promises that revenue will keep soaring — for now
-
-— *[TechCrunch AI](https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/)*
-
-**OpenAI — 2026-11-18**
-
-> [AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse
-
-— *[Latent Space](https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/)*
-
-**Nvidia — 2026-11-18**
-
-> Nvidia’s Strong Results Do Little to Settle Questions About Its Future
-
-— *[WSJ — World News](https://www.wsj.com/world/nvidias-strong-results-do-little-to-settle-questions-about-its-future-d1ba999d?mod=rss_worldnews)*
 
 ## 这是什么
 
