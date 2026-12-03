@@ -164,10 +164,13 @@ def fetch_daily_snapshots():
         print(f"[update_readme] /daily-snapshots fetch failed: {e}", file=sys.stderr)
         return []
 
-def fetch_voices(limit=50):
+def fetch_voices(limit=100, keep=15):
     try:
         data = fetch_json(f"{API}/voices?limit={limit}")
-        return data.get("voices", [])
+        voices = data.get("voices", [])
+        # Вариант B: 15 самых свежих по дате
+        voices.sort(key=lambda v: v.get("date", ""), reverse=True)
+        return voices[:keep]
     except Exception as e:
         print(f"[update_readme] /voices fetch failed: {e}", file=sys.stderr)
         return []
