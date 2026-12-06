@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月5日  
-**基线：** 2026年12月5日更新 — 基于 112 个项目（样本量：109）。
+**更新:** 2026年12月6日  
+**基线：** 2026年12月6日更新 — 基于 188 个项目（样本量：113）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-05) | 状态 |
+| 指标 | 数值 (12-06) | 状态 |
 |:---|:---:|:---:|
-| **🟢 人类得分** | 🌐 **0.569** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.547** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **+0.023** | 均衡 |
-| **📊 CI95** | **[−0.461, +0.534]** | 不确定 |
+| **🟢 人类得分** | 🌐 **0.570** | 当前值 |
+| **🔴 人工智能得分** | 🤖 **0.575** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **−0.005** | 均衡 |
+| **📊 CI95** | **[−0.468, +0.497]** | 不确定 |
 | **⚡ 阈值变化** | **1** | 检测到关键事件 |
-| **📈 分析项目** | **112** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **109** | 轴-信号对 |
+| **📈 分析项目** | **188** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **113** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12"]
+    x-axis ["27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12"]
     y-axis "差距" -0.216 --> 0.164
-    line [-0.079, -0.116, 0.064, 0.064, -0.006, -0.049, -0.103, 0.023, 0.023, 0.023]
+    line [-0.116, 0.064, 0.064, -0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | 临时版 |
 | 05/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | 临时版 |
 | 04/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | 临时版 |
 | 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | 临时版 |
@@ -74,7 +75,6 @@ xychart-beta
 | 29/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | 临时版 |
 | 28/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | 临时版 |
 | 27/11 | 23/11–29/11 | 0.585 | 0.469 | −0.116 | [−0.671, +0.545] | 68 | 51 | 临时版 |
-| 26/11 | 23/11–29/11 | 0.584 | 0.505 | −0.079 | [−0.941, +0.868] | 31 | 3 | 临时版 |
 
 #### 📚 协议历史
 
@@ -84,7 +84,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：05/12 — AI 0.547 · 人类 0.569 · 差距 +0.023 · 112 / 109 items.
+> 📌 临时协议（仅供参考，不在图表上）：06/12 — AI 0.575 · 人类 0.570 · 差距 −0.005 · 188 / 113 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -95,95 +95,95 @@ xychart-beta
 
 ### 🧠 前沿实验室
 
-**Jensen Huang (Nvidia) — 2026-12-02**
+**OpenAI — 2026-12-05**
 
-> Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett
+> OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 
-— *[NPR — World](https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader)*
+— *[TechCrunch AI](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)*
 
-**Jensen Huang (Nvidia) — 2026-12-02**
+**OpenAI — 2026-12-05**
 
-> Huang’s Maybach misstep
+> OpenAI’s annualized revenue reportedly hovers at $50B
 
-— *[Politico — Politics](https://www.politico.com/video/2026/12/02/huangs-maybach-misstep-2242796)*
+— *[TechCrunch AI](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)*
 
-**Nvidia — 2026-12-01**
+**Jensen Huang (Nvidia) — 2026-12-05**
 
-> Nvidia reveals AI servers designed for SpaceX satellites that will launch next year
+> In new SEC filing, Nvidia faults its own bosses as Huang probe continues
 
-— *[The Verge — AI](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)*
+— *[TechCrunch AI](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)*
 
-**OpenAI — 2026-11-30**
+**OpenAI — 2026-12-05**
 
-> OpenAI countersues Apple for allegedly stealing trade secrets
+> [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
 
-— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)*
+— *[Latent Space](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)*
 
-**Jensen Huang (Nvidia) — 2026-11-30**
+**OpenAI — 2026-12-05**
 
-> Now Jensen Huang says Nvidia will get tough on AI export controls
+> Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
-— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)*
+— *[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)*
 
-**Microsoft — 2026-11-30**
+**OpenAI — 2026-12-05**
 
-> Amazon launches AI office apps to challenge Microsoft and Google
+> Joint statement from OpenAI and Anthropic on recent advances in cryptography
 
-— *[The Verge — AI](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)*
+— *[OpenAI Blog](https://openai.com/index/joint-statement-recent-advances-cryptography)*
 
-**Google — 2026-11-30**
+**xAI — 2026-12-04**
 
-> Amazon launches AI office apps to challenge Microsoft and Google
+> Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI
 
-— *[The Verge — AI](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)*
+— *[Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)*
 
-**Mistral AI — 2026-11-30**
+**Jensen Huang (Nvidia) — 2026-12-04**
 
-> Introducing Mistral Multimodal Embed
+> Huang should fire his lawyers, Mulvaney says
 
-— *[Mistral AI](https://mistral.ai/news/mistral-multimodal-embed/)*
+— *[The Hill — Policy](https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/)*
 
-**Jensen Huang (Nvidia) — 2026-11-29**
+**Jensen Huang (Nvidia) — 2026-12-04**
 
-> Jensen Huang scheduled to testify before Congress this week
+> Senate Republican: Huang was 'compromised and naive'
 
-— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)*
+— *[The Hill — Policy](https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/)*
 
-**Meta — 2026-11-26**
+**Jensen Huang (Nvidia) — 2026-12-04**
 
-> Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
+> Trump defends Huang: 'Toughest questions that I've seen in a long time'
 
-— *[Hugging Face Blog](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)*
+— *[The Hill — Policy](https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/)*
 
-**Google — 2026-11-25**
+**Alibaba Qwen — 2026-12-04**
 
-> Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
+> Welcome Qwen 4: Cutting-edge intelligence on-device
 
-— *[The Verge — AI](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent)*
+— *[Hugging Face Blog](https://huggingface.co/blog/qwen4)*
 
-**Jensen Huang (Nvidia) — 2026-11-25**
+**Mistral AI — 2026-12-03**
 
-> Republican wants FBI and CIA answers before questioning Nvidia chief
+> Introducing Mistral Crash Dynamics.
 
-— *[NPR — World](https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation)*
+— *[Mistral AI](https://mistral.ai/news/mistral-crash-dynamics/)*
 
-**OpenAI — 2026-11-24**
+**OpenAI — 2026-12-03**
 
-> Clay helps sales teams win with Codex and ChatGPT
+> Intuit and OpenAI build NightFalcon to secure complex workflows
 
-— *[OpenAI Blog](https://openai.com/business/customer-stories/clay-plugins-openai)*
+— *[OpenAI Blog](https://openai.com/business/customer-stories/intuit)*
 
-**Google — 2026-11-24**
+**Mistral AI — 2026-12-02**
 
-> From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity
+> GLM-5.4 is now available on Mistral Cloud, on day zero.
 
-— *[Google DeepMind Blog](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)*
+— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
 
-**OpenAI — 2026-11-24**
+**Zhipu AI — 2026-12-02**
 
-> GPT-6 models demonstrate intrinsic protein-design capabilities
+> GLM-5.4 is now available on Mistral Cloud, on day zero.
 
-— *[OpenAI Blog](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)*
+— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
 
 ## 这是什么
 
