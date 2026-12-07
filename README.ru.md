@@ -129,6 +129,12 @@ xychart-beta
 
 — *[OpenAI Blog](https://openai.com/index/joint-statement-recent-advances-cryptography)*
 
+**Claude — 2026-12-04**
+
+> Anthropic’s Claude Still Falls for Old Jailbreak Exploits
+
+— *[IEEE Spectrum](https://spectrum.ieee.org/anthropic-ipo-security)*
+
 **xAI — 2026-12-04**
 
 > Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI
@@ -172,12 +178,6 @@ xychart-beta
 — *[OpenAI Blog](https://openai.com/business/customer-stories/intuit)*
 
 **Mistral AI — 2026-12-02**
-
-> GLM-5.4 is now available on Mistral Cloud, on day zero.
-
-— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
-
-**Zhipu AI — 2026-12-02**
 
 > GLM-5.4 is now available on Mistral Cloud, on day zero.
 
