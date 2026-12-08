@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 6, 2026  
-**Baseline:** Updated on December 6, 2026 — based on 188 items (sample size: 113).
+**Updated:** December 7, 2026  
+**Baseline:** Updated on December 7, 2026 — based on 196 items (sample size: 127).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-06) | Status |
+| Metric | Value (12-07) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.570** | Current value |
-| **🔴 AI Score** | 🤖 **0.575** | Current value |
+| **🟢 Humanity Score** | 🌐 **0.568** | Current value |
+| **🔴 AI Score** | 🤖 **0.572** | Current value |
 | **⚖️ Gap Index** | ⚖️ **−0.005** | Balanced |
-| **📊 CI95** | **[−0.468, +0.497]** | Inconclusive |
+| **📊 CI95** | **[−0.475, +0.518]** | Inconclusive |
 | **⚡ Threshold Shifts** | **1** | Critical events detected |
-| **📈 Items Analyzed** | **188** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **113** | Axis-signal pairs |
+| **📈 Items Analyzed** | **196** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **127** | Axis-signal pairs |
 
 </div>
 
@@ -34,10 +34,10 @@ and Humanity.**
 ```mermaid
 xychart-beta
     title "🟢 Humanity (bars) vs 🔴 AI (line) | History"
-    x-axis ["15/11", "22/11", "29/11"]
+    x-axis ["15/11", "22/11", "29/11", "06/12"]
     y-axis "Score" 0.400 --> 0.881
-    bar [0.811, 0.718, 0.652]
-    line [0.814, 0.831, 0.562]
+    bar [0.811, 0.718, 0.652, 0.568]
+    line [0.814, 0.831, 0.562, 0.572]
 ```
 
 #### 📉 Gap Index Dynamics (Humanity minus AI)
@@ -45,9 +45,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Gap Index | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["15/11", "22/11", "29/11"]
+    x-axis ["15/11", "22/11", "29/11", "06/12"]
     y-axis "Gap" -0.163 --> 0.250
-    line [-0.003, -0.113, 0.090]
+    line [-0.003, -0.113, 0.090, -0.005]
 ```
 
 #### 📅 Daily Gap trajectory
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12"]
-    y-axis "Gap" -0.216 --> 0.164
-    line [-0.116, 0.064, 0.064, -0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005]
+    x-axis ["28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●"]
+    y-axis "Gap" -0.203 --> 0.164
+    line [0.064, 0.064, -0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL ● |
 | 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | INTERIM |
 | 05/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | INTERIM |
 | 04/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | INTERIM |
@@ -73,18 +74,15 @@ xychart-beta
 | 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | INTERIM |
 | 29/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
 | 28/11 | 23/11–29/11 | 0.589 | 0.653 | +0.064 | [−0.445, +0.682] | 106 | 111 | INTERIM |
-| 27/11 | 23/11–29/11 | 0.585 | 0.469 | −0.116 | [−0.671, +0.545] | 68 | 51 | INTERIM |
 
 #### 📚 Historical Protocols
 
 | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|
+| 06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL |
 | 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | FINAL |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
-
-> 📌 Interim (reference, not on chart): 06/12 — AI 0.575 · Humanity 0.570 · Gap −0.005 · 188 / 113 items.
-> Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
 
