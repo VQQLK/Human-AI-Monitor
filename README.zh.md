@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月9日  
-**基线：** 2026年12月9日更新 — 基于 34 个项目（样本量：51）。
+**更新:** 2026年12月10日  
+**基线：** 2026年12月10日更新 — 基于 72 个项目（样本量：55）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-09) | 状态 |
+| 指标 | 数值 (12-10) | 状态 |
 |:---|:---:|:---:|
 | **🟢 人类得分** | 🌐 **0.637** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.504** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **+0.133** | 人类领先 |
-| **📊 CI95** | **[−0.477, +0.734]** | 不确定 |
+| **🔴 人工智能得分** | 🤖 **0.548** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **+0.089** | 人类领先 |
+| **📊 CI95** | **[−0.486, +0.716]** | 不确定 |
 | **⚡ 阈值变化** | **1** | 检测到关键事件 |
-| **📈 分析项目** | **34** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **51** | 轴-信号对 |
+| **📈 分析项目** | **72** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **55** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12"]
+    x-axis ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12"]
     y-axis "差距" -0.203 --> 0.233
-    line [-0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133]
+    line [-0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 10/12 | 07/12–13/12 | 0.548 | 0.637 | +0.089 | [−0.486, +0.716] | 72 | 55 | 临时版 |
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | 临时版 |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | 临时版 |
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | 最终版 ● |
@@ -74,7 +75,6 @@ xychart-beta
 | 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | 临时版 |
 | 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | 临时版 |
 | 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | 临时版 |
-| 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | 临时版 |
 
 #### 📚 协议历史
 
@@ -85,7 +85,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：09/12 — AI 0.504 · 人类 0.637 · 差距 +0.133 · 34 / 51 items.
+> 📌 临时协议（仅供参考，不在图表上）：10/12 — AI 0.548 · 人类 0.637 · 差距 +0.089 · 72 / 55 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -95,6 +95,36 @@ xychart-beta
 ## 声音
 
 ### 🧠 前沿实验室
+
+**Google — 2026-12-10**
+
+> AlphaFold Kinome: Mapping the internal wiring of the cell
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
+
+**OpenAI — 2026-12-09**
+
+> OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+
+— *[OpenAI Blog](https://openai.com/index/violence-interventions-in-chatgpt)*
+
+**OpenAI — 2026-12-09**
+
+> How Mazda and OpenAI are rethinking automotive design with Astra
+
+— *[OpenAI Blog](https://openai.com/index/mazda-openai-automotive-design-astra)*
+
+**Perplexity AI — 2026-12-08**
+
+> Perplexity builds and secures AI search with Codex and Daybreak
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)*
+
+**OpenAI — 2026-12-08**
+
+> Millennium expands access to OpenAI models and expertise
+
+— *[OpenAI Blog](https://openai.com/index/millennium-expands-openai-access)*
 
 **OpenAI — 2026-12-05**
 
@@ -155,36 +185,6 @@ xychart-beta
 > Senate Republican: Huang was 'compromised and naive'
 
 — *[The Hill — Policy](https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/)*
-
-**Jensen Huang (Nvidia) — 2026-12-04**
-
-> Trump defends Huang: 'Toughest questions that I've seen in a long time'
-
-— *[The Hill — Policy](https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/)*
-
-**Alibaba Qwen — 2026-12-04**
-
-> Welcome Qwen 4: Cutting-edge intelligence on-device
-
-— *[Hugging Face Blog](https://huggingface.co/blog/qwen4)*
-
-**Mistral AI — 2026-12-03**
-
-> Introducing Mistral Crash Dynamics.
-
-— *[Mistral AI](https://mistral.ai/news/mistral-crash-dynamics/)*
-
-**OpenAI — 2026-12-03**
-
-> Intuit and OpenAI build NightFalcon to secure complex workflows
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/intuit)*
-
-**Mistral AI — 2026-12-02**
-
-> GLM-5.4 is now available on Mistral Cloud, on day zero.
-
-— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
 
 ## 这是什么
 

@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 9, 2026  
-**Baseline:** Updated on December 9, 2026 — based on 34 items (sample size: 51).
+**Updated:** December 10, 2026  
+**Baseline:** Updated on December 10, 2026 — based on 72 items (sample size: 55).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-09) | Status |
+| Metric | Value (12-10) | Status |
 |:---|:---:|:---:|
 | **🟢 Humanity Score** | 🌐 **0.637** | Current value |
-| **🔴 AI Score** | 🤖 **0.504** | Current value |
-| **⚖️ Gap Index** | ⚖️ **+0.133** | Humanity is ahead |
-| **📊 CI95** | **[−0.477, +0.734]** | Inconclusive |
+| **🔴 AI Score** | 🤖 **0.548** | Current value |
+| **⚖️ Gap Index** | ⚖️ **+0.089** | Humanity is ahead |
+| **📊 CI95** | **[−0.486, +0.716]** | Inconclusive |
 | **⚡ Threshold Shifts** | **1** | Critical events detected |
-| **📈 Items Analyzed** | **34** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **51** | Axis-signal pairs |
+| **📈 Items Analyzed** | **72** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **55** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12"]
+    x-axis ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12"]
     y-axis "Gap" -0.203 --> 0.233
-    line [-0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133]
+    line [-0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 10/12 | 07/12–13/12 | 0.548 | 0.637 | +0.089 | [−0.486, +0.716] | 72 | 55 | INTERIM |
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL ● |
@@ -73,7 +74,6 @@ xychart-beta
 | 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | INTERIM |
 | 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | INTERIM |
 | 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | INTERIM |
-| 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -84,7 +84,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 09/12 — AI 0.504 · Humanity 0.637 · Gap +0.133 · 34 / 51 items.
+> 📌 Interim (reference, not on chart): 10/12 — AI 0.548 · Humanity 0.637 · Gap +0.089 · 72 / 55 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -94,6 +94,36 @@ xychart-beta
 ## Voices
 
 ### 🧠 Frontier Labs
+
+**Google — 2026-12-10**
+
+> AlphaFold Kinome: Mapping the internal wiring of the cell
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
+
+**OpenAI — 2026-12-09**
+
+> OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+
+— *[OpenAI Blog](https://openai.com/index/violence-interventions-in-chatgpt)*
+
+**OpenAI — 2026-12-09**
+
+> How Mazda and OpenAI are rethinking automotive design with Astra
+
+— *[OpenAI Blog](https://openai.com/index/mazda-openai-automotive-design-astra)*
+
+**Perplexity AI — 2026-12-08**
+
+> Perplexity builds and secures AI search with Codex and Daybreak
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)*
+
+**OpenAI — 2026-12-08**
+
+> Millennium expands access to OpenAI models and expertise
+
+— *[OpenAI Blog](https://openai.com/index/millennium-expands-openai-access)*
 
 **OpenAI — 2026-12-05**
 
@@ -154,36 +184,6 @@ xychart-beta
 > Senate Republican: Huang was 'compromised and naive'
 
 — *[The Hill — Policy](https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/)*
-
-**Jensen Huang (Nvidia) — 2026-12-04**
-
-> Trump defends Huang: 'Toughest questions that I've seen in a long time'
-
-— *[The Hill — Policy](https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/)*
-
-**Alibaba Qwen — 2026-12-04**
-
-> Welcome Qwen 4: Cutting-edge intelligence on-device
-
-— *[Hugging Face Blog](https://huggingface.co/blog/qwen4)*
-
-**Mistral AI — 2026-12-03**
-
-> Introducing Mistral Crash Dynamics.
-
-— *[Mistral AI](https://mistral.ai/news/mistral-crash-dynamics/)*
-
-**OpenAI — 2026-12-03**
-
-> Intuit and OpenAI build NightFalcon to secure complex workflows
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/intuit)*
-
-**Mistral AI — 2026-12-02**
-
-> GLM-5.4 is now available on Mistral Cloud, on day zero.
-
-— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
 
 ## What is this
 

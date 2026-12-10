@@ -7,22 +7,22 @@
 
 ## 📊 Текущее состояние развития
 
-**Обновлено:** 9 декабря 2026  
-**Базовая линия:** Обновлено 9 декабря 2026 — на основе 34 элементов (размер выборки: 51).
+**Обновлено:** 10 декабря 2026  
+**Базовая линия:** Обновлено 10 декабря 2026 — на основе 72 элементов (размер выборки: 55).
 
 ### 🌍 Индекс разрыва Human–AI (Достижения vs Прогресс)
 
 <div align="center">
 
-| Метрика | Значение (09.12) | Статус |
+| Метрика | Значение (10.12) | Статус |
 |:---|:---:|:---:|
 | **🟢 Оценка Человечества** | 🌐 **0.637** | Текущее значение |
-| **🔴 Оценка ИИ** | 🤖 **0.504** | Текущее значение |
-| **⚖️ Индекс разрыва** | ⚖️ **+0.133** | Человечество впереди |
-| **📊 CI95** | **[−0.477, +0.734]** | Неопределённо |
+| **🔴 Оценка ИИ** | 🤖 **0.548** | Текущее значение |
+| **⚖️ Индекс разрыва** | ⚖️ **+0.089** | Человечество впереди |
+| **📊 CI95** | **[−0.486, +0.716]** | Неопределённо |
 | **⚡ Ключевых сдвигов** | **1** | Обнаружены критические события |
-| **📈 Анализированных событий** | **34** | Недельная выборка |
-| **🔬 Размер выборки (байесовский)** | **51** | Пары «ось-сигнал» |
+| **📈 Анализированных событий** | **72** | Недельная выборка |
+| **🔬 Размер выборки (байесовский)** | **55** | Пары «ось-сигнал» |
 
 </div>
 
@@ -54,15 +54,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Ежедневный разрыв | Положительный = Человечество впереди, Отрицательный = ИИ впереди"
-    x-axis ["30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12"]
+    x-axis ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12"]
     y-axis "Разрыв" -0.203 --> 0.233
-    line [-0.006, -0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133]
+    line [-0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089]
 ```
 
 > ● = итог недели (FINAL, закрытая неделя); остальные точки — накопление (INTERIM). Смена недели между соседними датами не является суточным изменением.
 
 | Дата | Неделя | ИИ | Человечество | Разрыв | CI95 | Элементов | Выборка | Тип |
 |---|---|---|---|---|---|---|---|---|
+| 10/12 | 07/12–13/12 | 0.548 | 0.637 | +0.089 | [−0.486, +0.716] | 72 | 55 | ПРОМЕЖУТОЧНЫЙ |
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | ПРОМЕЖУТОЧНЫЙ |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | ПРОМЕЖУТОЧНЫЙ |
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | ФИНАЛЬНЫЙ ● |
@@ -72,7 +73,6 @@ xychart-beta
 | 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | ПРОМЕЖУТОЧНЫЙ |
 | 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | ПРОМЕЖУТОЧНЫЙ |
 | 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | ПРОМЕЖУТОЧНЫЙ |
-| 30/11 | 30/11–06/12 | 0.506 | 0.499 | −0.006 | [−0.921, +0.921] | 8 | 1 | ПРОМЕЖУТОЧНЫЙ |
 
 #### 📚 История протоколов
 
@@ -83,7 +83,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | ФИНАЛЬНЫЙ |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | ФИНАЛЬНЫЙ |
 
-> 📌 Промежуточный протокол (справочно, не на графике): 09/12 — ИИ 0.504 · Человечество 0.637 · Разрыв +0.133 · 34 / 51 items.
+> 📌 Промежуточный протокол (справочно, не на графике): 10/12 — ИИ 0.548 · Человечество 0.637 · Разрыв +0.089 · 72 / 55 items.
 > Последняя точка — ПРОМЕЖУТОЧНАЯ, будет заменена ФИНАЛЬНОЙ в понедельник.
 
 ---
@@ -93,6 +93,36 @@ xychart-beta
 ## Мнения
 
 ### 🧠 Ведущие Лаборатории ИИ
+
+**Google — 2026-12-10**
+
+> AlphaFold Kinome: Mapping the internal wiring of the cell
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
+
+**OpenAI — 2026-12-09**
+
+> OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+
+— *[OpenAI Blog](https://openai.com/index/violence-interventions-in-chatgpt)*
+
+**OpenAI — 2026-12-09**
+
+> How Mazda and OpenAI are rethinking automotive design with Astra
+
+— *[OpenAI Blog](https://openai.com/index/mazda-openai-automotive-design-astra)*
+
+**Perplexity AI — 2026-12-08**
+
+> Perplexity builds and secures AI search with Codex and Daybreak
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)*
+
+**OpenAI — 2026-12-08**
+
+> Millennium expands access to OpenAI models and expertise
+
+— *[OpenAI Blog](https://openai.com/index/millennium-expands-openai-access)*
 
 **OpenAI — 2026-12-05**
 
@@ -153,36 +183,6 @@ xychart-beta
 > Senate Republican: Huang was 'compromised and naive'
 
 — *[The Hill — Policy](https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/)*
-
-**Jensen Huang (Nvidia) — 2026-12-04**
-
-> Trump defends Huang: 'Toughest questions that I've seen in a long time'
-
-— *[The Hill — Policy](https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/)*
-
-**Alibaba Qwen — 2026-12-04**
-
-> Welcome Qwen 4: Cutting-edge intelligence on-device
-
-— *[Hugging Face Blog](https://huggingface.co/blog/qwen4)*
-
-**Mistral AI — 2026-12-03**
-
-> Introducing Mistral Crash Dynamics.
-
-— *[Mistral AI](https://mistral.ai/news/mistral-crash-dynamics/)*
-
-**OpenAI — 2026-12-03**
-
-> Intuit and OpenAI build NightFalcon to secure complex workflows
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/intuit)*
-
-**Mistral AI — 2026-12-02**
-
-> GLM-5.4 is now available on Mistral Cloud, on day zero.
-
-— *[Mistral AI](https://mistral.ai/news/glm-5-4/)*
 
 ## Что это
 
