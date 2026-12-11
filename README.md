@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 10, 2026  
-**Baseline:** Updated on December 10, 2026 — based on 72 items (sample size: 55).
+**Updated:** December 11, 2026  
+**Baseline:** Updated on December 11, 2026 — based on 110 items (sample size: 103).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-10) | Status |
+| Metric | Value (12-11) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.637** | Current value |
+| **🟢 Humanity Score** | 🌐 **0.663** | Current value |
 | **🔴 AI Score** | 🤖 **0.548** | Current value |
-| **⚖️ Gap Index** | ⚖️ **+0.089** | Humanity is ahead |
-| **📊 CI95** | **[−0.486, +0.716]** | Inconclusive |
-| **⚡ Threshold Shifts** | **1** | Critical events detected |
-| **📈 Items Analyzed** | **72** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **55** | Axis-signal pairs |
+| **⚖️ Gap Index** | ⚖️ **+0.115** | Humanity is ahead |
+| **📊 CI95** | **[−0.440, +0.735]** | Inconclusive |
+| **⚡ Threshold Shifts** | **2** | Critical events detected |
+| **📈 Items Analyzed** | **110** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **103** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12"]
+    x-axis ["02/12", "03/12", "04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12"]
     y-axis "Gap" -0.203 --> 0.233
-    line [-0.049, -0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089]
+    line [-0.103, 0.023, 0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089, 0.115]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 11/12 | 07/12–13/12 | 0.548 | 0.663 | +0.115 | [−0.440, +0.735] | 110 | 103 | INTERIM |
 | 10/12 | 07/12–13/12 | 0.548 | 0.637 | +0.089 | [−0.486, +0.716] | 72 | 55 | INTERIM |
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 04/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | INTERIM |
 | 03/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 113 | 109 | INTERIM |
 | 02/12 | 30/11–06/12 | 0.549 | 0.446 | −0.103 | [−0.620, +0.431] | 76 | 54 | INTERIM |
-| 01/12 | 30/11–06/12 | 0.546 | 0.497 | −0.049 | [−0.835, +0.761] | 37 | 5 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -84,7 +84,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 10/12 — AI 0.548 · Humanity 0.637 · Gap +0.089 · 72 / 55 items.
+> 📌 Interim (reference, not on chart): 11/12 — AI 0.548 · Humanity 0.663 · Gap +0.115 · 110 / 103 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -179,11 +179,13 @@ xychart-beta
 
 — *[The Hill — Policy](https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/)*
 
-**Jensen Huang (Nvidia) — 2026-12-04**
+### 💼 Investors & Tech Leaders
 
-> Senate Republican: Huang was 'compromised and naive'
+**Bill Gates (Gates Foundation) — 2026-12-09**
 
-— *[The Hill — Policy](https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/)*
+> 🔞 New Year, New Age Gates | EFFector 38.22
+
+— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822)*
 
 ## What is this
 
