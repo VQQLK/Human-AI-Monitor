@@ -8,21 +8,21 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 13, 2026  
-**Baseline:** Updated on December 13, 2026 — based on 149 items (sample size: 164).
+**Updated:** December 14, 2026  
+**Baseline:** Updated on December 14, 2026 — based on 164 items (sample size: 164).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-13) | Status |
+| Metric | Value (12-14) | Status |
 |:---|:---:|:---:|
 | **🟢 Humanity Score** | 🌐 **0.726** | Current value |
 | **🔴 AI Score** | 🤖 **0.551** | Current value |
 | **⚖️ Gap Index** | ⚖️ **+0.175** | Humanity is ahead |
 | **📊 CI95** | **[−0.358, +0.773]** | Inconclusive |
 | **⚡ Threshold Shifts** | **2** | Critical events detected |
-| **📈 Items Analyzed** | **149** | Weekly sample |
+| **📈 Items Analyzed** | **164** | Weekly sample |
 | **🔬 Sample Size (Bayesian)** | **164** | Axis-signal pairs |
 
 </div>
@@ -34,10 +34,10 @@ and Humanity.**
 ```mermaid
 xychart-beta
     title "🟢 Humanity (bars) vs 🔴 AI (line) | History"
-    x-axis ["15/11", "22/11", "29/11", "06/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
     y-axis "Score" 0.400 --> 0.881
-    bar [0.811, 0.718, 0.652, 0.568]
-    line [0.814, 0.831, 0.562, 0.572]
+    bar [0.811, 0.718, 0.652, 0.568, 0.726]
+    line [0.814, 0.831, 0.562, 0.572, 0.551]
 ```
 
 #### 📉 Gap Index Dynamics (Humanity minus AI)
@@ -45,9 +45,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Gap Index | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["15/11", "22/11", "29/11", "06/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
     y-axis "Gap" -0.163 --> 0.250
-    line [-0.003, -0.113, 0.090, -0.005]
+    line [-0.003, -0.113, 0.090, -0.005, 0.175]
 ```
 
 #### 📅 Daily Gap trajectory
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12"]
+    x-axis ["05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●"]
     y-axis "Gap" -0.105 --> 0.275
-    line [0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175]
+    line [0.023, -0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | FINAL ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | INTERIM |
 | 12/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | INTERIM |
 | 11/12 | 07/12–13/12 | 0.548 | 0.663 | +0.115 | [−0.440, +0.735] | 110 | 103 | INTERIM |
@@ -73,19 +74,16 @@ xychart-beta
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL ● |
 | 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | INTERIM |
 | 05/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | INTERIM |
-| 04/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | INTERIM |
 
 #### 📚 Historical Protocols
 
 | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|
+| 13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | FINAL |
 | 06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL |
 | 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | FINAL |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
-
-> 📌 Interim (reference, not on chart): 13/12 — AI 0.551 · Humanity 0.726 · Gap +0.175 · 149 / 164 items.
-> Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
 
@@ -95,11 +93,35 @@ xychart-beta
 
 ### 🧠 Frontier Labs
 
+**OpenAI — 2026-12-11**
+
+> Introducing GPT‑6.3 Astra
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-3-astra)*
+
+**OpenAI — 2026-12-11**
+
+> How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/mozilla-firefox-security)*
+
+**Google — 2026-12-10**
+
+> Training the next Olmo with Google Cloud TPUs
+
+— *[Hugging Face Blog](https://huggingface.co/blog/allenai/google-cloud-neurips)*
+
 **Google — 2026-12-10**
 
 > AlphaFold Kinome: Mapping the internal wiring of the cell
 
 — *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
+
+**Nvidia — 2026-12-09**
+
+> What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
+
+— *[Hugging Face Blog](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)*
 
 **OpenAI — 2026-12-09**
 
@@ -154,30 +176,6 @@ xychart-beta
 > Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
 — *[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)*
-
-**OpenAI — 2026-12-05**
-
-> Joint statement from OpenAI and Anthropic on recent advances in cryptography
-
-— *[OpenAI Blog](https://openai.com/index/joint-statement-recent-advances-cryptography)*
-
-**Claude — 2026-12-04**
-
-> Anthropic’s Claude Still Falls for Old Jailbreak Exploits
-
-— *[IEEE Spectrum](https://spectrum.ieee.org/anthropic-ipo-security)*
-
-**xAI — 2026-12-04**
-
-> Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI
-
-— *[Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)*
-
-**Jensen Huang (Nvidia) — 2026-12-04**
-
-> Huang should fire his lawyers, Mulvaney says
-
-— *[The Hill — Policy](https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/)*
 
 ### 💼 Investors & Tech Leaders
 

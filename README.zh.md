@@ -9,21 +9,21 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月13日  
-**基线：** 2026年12月13日更新 — 基于 149 个项目（样本量：164）。
+**更新:** 2026年12月14日  
+**基线：** 2026年12月14日更新 — 基于 164 个项目（样本量：164）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-13) | 状态 |
+| 指标 | 数值 (12-14) | 状态 |
 |:---|:---:|:---:|
 | **🟢 人类得分** | 🌐 **0.726** | 当前值 |
 | **🔴 人工智能得分** | 🤖 **0.551** | 当前值 |
 | **⚖️ 差距指数** | ⚖️ **+0.175** | 人类领先 |
 | **📊 CI95** | **[−0.358, +0.773]** | 不确定 |
 | **⚡ 阈值变化** | **2** | 检测到关键事件 |
-| **📈 分析项目** | **149** | 每周样本 |
+| **📈 分析项目** | **164** | 每周样本 |
 | **🔬 样本量（贝叶斯）** | **164** | 轴-信号对 |
 
 </div>
@@ -35,10 +35,10 @@
 ```mermaid
 xychart-beta
     title "🟢 人类 (柱状) vs 🔴 人工智能 (折线) | 历史"
-    x-axis ["15/11", "22/11", "29/11", "06/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
     y-axis "得分" 0.400 --> 0.881
-    bar [0.811, 0.718, 0.652, 0.568]
-    line [0.814, 0.831, 0.562, 0.572]
+    bar [0.811, 0.718, 0.652, 0.568, 0.726]
+    line [0.814, 0.831, 0.562, 0.572, 0.551]
 ```
 
 #### 📉 差距指数动态 (人类减去人工智能)
@@ -46,9 +46,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "差距指数 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["15/11", "22/11", "29/11", "06/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
     y-axis "差距" -0.163 --> 0.250
-    line [-0.003, -0.113, 0.090, -0.005]
+    line [-0.003, -0.113, 0.090, -0.005, 0.175]
 ```
 
 #### 📅 每日差距轨迹
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["04/12", "05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12"]
+    x-axis ["05/12", "06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●"]
     y-axis "差距" -0.105 --> 0.275
-    line [0.023, 0.023, -0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175]
+    line [0.023, -0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | 最终版 ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | 临时版 |
 | 12/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | 临时版 |
 | 11/12 | 07/12–13/12 | 0.548 | 0.663 | +0.115 | [−0.440, +0.735] | 110 | 103 | 临时版 |
@@ -74,19 +75,16 @@ xychart-beta
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | 最终版 ● |
 | 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | 临时版 |
 | 05/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | 临时版 |
-| 04/12 | 30/11–06/12 | 0.547 | 0.569 | +0.023 | [−0.461, +0.534] | 112 | 109 | 临时版 |
 
 #### 📚 协议历史
 
 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|
+| 13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | 最终版 |
 | 06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | 最终版 |
 | 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | 最终版 |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
-
-> 📌 临时协议（仅供参考，不在图表上）：13/12 — AI 0.551 · 人类 0.726 · 差距 +0.175 · 149 / 164 items.
-> 最后一点为临时版，将于周一替换为最终版。
 
 ---
 
@@ -96,11 +94,35 @@ xychart-beta
 
 ### 🧠 前沿实验室
 
+**OpenAI — 2026-12-11**
+
+> Introducing GPT‑6.3 Astra
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-3-astra)*
+
+**OpenAI — 2026-12-11**
+
+> How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/mozilla-firefox-security)*
+
+**Google — 2026-12-10**
+
+> Training the next Olmo with Google Cloud TPUs
+
+— *[Hugging Face Blog](https://huggingface.co/blog/allenai/google-cloud-neurips)*
+
 **Google — 2026-12-10**
 
 > AlphaFold Kinome: Mapping the internal wiring of the cell
 
 — *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
+
+**Nvidia — 2026-12-09**
+
+> What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
+
+— *[Hugging Face Blog](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)*
 
 **OpenAI — 2026-12-09**
 
@@ -155,30 +177,6 @@ xychart-beta
 > Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
 — *[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)*
-
-**OpenAI — 2026-12-05**
-
-> Joint statement from OpenAI and Anthropic on recent advances in cryptography
-
-— *[OpenAI Blog](https://openai.com/index/joint-statement-recent-advances-cryptography)*
-
-**Claude — 2026-12-04**
-
-> Anthropic’s Claude Still Falls for Old Jailbreak Exploits
-
-— *[IEEE Spectrum](https://spectrum.ieee.org/anthropic-ipo-security)*
-
-**xAI — 2026-12-04**
-
-> Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI
-
-— *[Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)*
-
-**Jensen Huang (Nvidia) — 2026-12-04**
-
-> Huang should fire his lawyers, Mulvaney says
-
-— *[The Hill — Policy](https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/)*
 
 ### 💼 投资人与科技领袖
 
