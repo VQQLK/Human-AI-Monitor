@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月15日  
-**基线：** 2026年12月15日更新 — 基于 4 个项目（样本量：2）。
+**更新:** 2026年12月16日  
+**基线：** 2026年12月16日更新 — 基于 41 个项目（样本量：9）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-15) | 状态 |
+| 指标 | 数值 (12-16) | 状态 |
 |:---|:---:|:---:|
 | **🟢 人类得分** | 🌐 **0.502** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.507** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **−0.006** | 均衡 |
-| **📊 CI95** | **[−0.921, +0.926]** | 不确定 |
+| **🔴 人工智能得分** | 🤖 **0.556** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **−0.054** | 人工智能领先 |
+| **📊 CI95** | **[−0.941, +0.884]** | 不确定 |
 | **⚡ 阈值变化** | **0** | 无关键事件 |
-| **📈 分析项目** | **4** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **2** | 轴-信号对 |
+| **📈 分析项目** | **41** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **9** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●", "15/12"]
-    y-axis "差距" -0.106 --> 0.275
-    line [-0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175, -0.006]
+    x-axis ["07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●", "15/12", "16/12"]
+    y-axis "差距" -0.154 --> 0.275
+    line [-0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175, -0.006, -0.054]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 16/12 | 14/12–20/12 | 0.556 | 0.502 | −0.054 | [−0.941, +0.884] | 41 | 9 | 临时版 |
 | 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | 临时版 |
 | 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | 最终版 ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | 临时版 |
@@ -74,7 +75,6 @@ xychart-beta
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | 临时版 |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | 临时版 |
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | 最终版 ● |
-| 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | 临时版 |
 
 #### 📚 协议历史
 
@@ -86,7 +86,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：15/12 — AI 0.507 · 人类 0.502 · 差距 −0.006 · 4 / 2 items.
+> 📌 临时协议（仅供参考，不在图表上）：16/12 — AI 0.556 · 人类 0.502 · 差距 −0.054 · 41 / 9 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -96,6 +96,36 @@ xychart-beta
 ## 声音
 
 ### 🧠 前沿实验室
+
+**Nvidia — 2026-12-15**
+
+> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+
+— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)*
+
+**Google — 2026-12-15**
+
+> Gemini Decision 2: A frontier decision model
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)*
+
+**Google — 2026-12-15**
+
+> How Gemini 4 is helping scientists accelerate their research
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)*
+
+**Claude — 2026-12-15**
+
+> Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
+
+— *[Anthropic News](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)*
+
+**OpenAI — 2026-12-14**
+
+> OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+
+— *[OpenAI Blog](https://openai.com/index/norad-tracks-santa-2026)*
 
 **OpenAI — 2026-12-11**
 
@@ -150,36 +180,6 @@ xychart-beta
 > Millennium expands access to OpenAI models and expertise
 
 — *[OpenAI Blog](https://openai.com/index/millennium-expands-openai-access)*
-
-**OpenAI — 2026-12-05**
-
-> OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)*
-
-**OpenAI — 2026-12-05**
-
-> OpenAI’s annualized revenue reportedly hovers at $50B
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)*
-
-**Jensen Huang (Nvidia) — 2026-12-05**
-
-> In new SEC filing, Nvidia faults its own bosses as Huang probe continues
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)*
-
-**OpenAI — 2026-12-05**
-
-> [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
-
-— *[Latent Space](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)*
-
-**OpenAI — 2026-12-05**
-
-> Joint statement from Anthropic and OpenAI on recent advances in cryptography
-
-— *[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)*
 
 ### 💼 投资人与科技领袖
 

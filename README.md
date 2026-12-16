@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 15, 2026  
-**Baseline:** Updated on December 15, 2026 — based on 4 items (sample size: 2).
+**Updated:** December 16, 2026  
+**Baseline:** Updated on December 16, 2026 — based on 41 items (sample size: 9).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-15) | Status |
+| Metric | Value (12-16) | Status |
 |:---|:---:|:---:|
 | **🟢 Humanity Score** | 🌐 **0.502** | Current value |
-| **🔴 AI Score** | 🤖 **0.507** | Current value |
-| **⚖️ Gap Index** | ⚖️ **−0.006** | Balanced |
-| **📊 CI95** | **[−0.921, +0.926]** | Inconclusive |
+| **🔴 AI Score** | 🤖 **0.556** | Current value |
+| **⚖️ Gap Index** | ⚖️ **−0.054** | AI is ahead |
+| **📊 CI95** | **[−0.941, +0.884]** | Inconclusive |
 | **⚡ Threshold Shifts** | **0** | No critical events |
-| **📈 Items Analyzed** | **4** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **2** | Axis-signal pairs |
+| **📈 Items Analyzed** | **41** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **9** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["06/12", "07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●", "15/12"]
-    y-axis "Gap" -0.106 --> 0.275
-    line [-0.005, -0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175, -0.006]
+    x-axis ["07/12 ●", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12 ●", "15/12", "16/12"]
+    y-axis "Gap" -0.154 --> 0.275
+    line [-0.005, 0.133, 0.133, 0.089, 0.115, 0.175, 0.175, 0.175, -0.006, -0.054]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 16/12 | 14/12–20/12 | 0.556 | 0.502 | −0.054 | [−0.941, +0.884] | 41 | 9 | INTERIM |
 | 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | INTERIM |
 | 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | FINAL ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 09/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
 | 08/12 | 07/12–13/12 | 0.504 | 0.637 | +0.133 | [−0.477, +0.734] | 34 | 51 | INTERIM |
 | 07/12 | 30/11–06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | FINAL ● |
-| 06/12 | 30/11–06/12 | 0.575 | 0.570 | −0.005 | [−0.468, +0.497] | 188 | 113 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -85,7 +85,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 15/12 — AI 0.507 · Humanity 0.502 · Gap −0.006 · 4 / 2 items.
+> 📌 Interim (reference, not on chart): 16/12 — AI 0.556 · Humanity 0.502 · Gap −0.054 · 41 / 9 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -95,6 +95,36 @@ xychart-beta
 ## Voices
 
 ### 🧠 Frontier Labs
+
+**Nvidia — 2026-12-15**
+
+> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+
+— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)*
+
+**Google — 2026-12-15**
+
+> Gemini Decision 2: A frontier decision model
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)*
+
+**Google — 2026-12-15**
+
+> How Gemini 4 is helping scientists accelerate their research
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)*
+
+**Claude — 2026-12-15**
+
+> Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
+
+— *[Anthropic News](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)*
+
+**OpenAI — 2026-12-14**
+
+> OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+
+— *[OpenAI Blog](https://openai.com/index/norad-tracks-santa-2026)*
 
 **OpenAI — 2026-12-11**
 
@@ -149,36 +179,6 @@ xychart-beta
 > Millennium expands access to OpenAI models and expertise
 
 — *[OpenAI Blog](https://openai.com/index/millennium-expands-openai-access)*
-
-**OpenAI — 2026-12-05**
-
-> OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)*
-
-**OpenAI — 2026-12-05**
-
-> OpenAI’s annualized revenue reportedly hovers at $50B
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)*
-
-**Jensen Huang (Nvidia) — 2026-12-05**
-
-> In new SEC filing, Nvidia faults its own bosses as Huang probe continues
-
-— *[TechCrunch AI](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)*
-
-**OpenAI — 2026-12-05**
-
-> [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
-
-— *[Latent Space](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/)*
-
-**OpenAI — 2026-12-05**
-
-> Joint statement from Anthropic and OpenAI on recent advances in cryptography
-
-— *[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)*
 
 ### 💼 Investors & Tech Leaders
 
