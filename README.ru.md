@@ -95,6 +95,12 @@ xychart-beta
 
 ### 🧠 Ведущие Лаборатории ИИ
 
+**Claude — 2026-12-18**
+
+> STAT+: Claude ‘conjectures’ some very weird biology
+
+— *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
+
 **OpenAI — 2026-12-16**
 
 > Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
@@ -172,12 +178,6 @@ xychart-beta
 > How Mazda and OpenAI are rethinking automotive design with Astra
 
 — *[OpenAI Blog](https://openai.com/index/mazda-openai-automotive-design-astra)*
-
-**Perplexity AI — 2026-12-08**
-
-> Perplexity builds and secures AI search with Codex and Daybreak
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)*
 
 ### 💼 Инвесторы и техлидеры
 
