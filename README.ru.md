@@ -7,22 +7,22 @@
 
 ## 📊 Текущее состояние развития
 
-**Обновлено:** 20 декабря 2026  
-**Базовая линия:** Обновлено 20 декабря 2026 — на основе 116 элементов (размер выборки: 112).
+**Обновлено:** 21 декабря 2026  
+**Базовая линия:** Обновлено 21 декабря 2026 — на основе 139 элементов (размер выборки: 117).
 
 ### 🌍 Индекс разрыва Human–AI (Достижения vs Прогресс)
 
 <div align="center">
 
-| Метрика | Значение (20.12) | Статус |
+| Метрика | Значение (21.12) | Статус |
 |:---|:---:|:---:|
-| **🟢 Оценка Человечества** | 🌐 **0.695** | Текущее значение |
-| **🔴 Оценка ИИ** | 🤖 **0.550** | Текущее значение |
-| **⚖️ Индекс разрыва** | ⚖️ **+0.144** | Человечество впереди |
-| **📊 CI95** | **[−0.407, +0.759]** | Неопределённо |
+| **🟢 Оценка Человечества** | 🌐 **0.693** | Текущее значение |
+| **🔴 Оценка ИИ** | 🤖 **0.537** | Текущее значение |
+| **⚖️ Индекс разрыва** | ⚖️ **+0.157** | Человечество впереди |
+| **📊 CI95** | **[−0.316, +0.635]** | Неопределённо |
 | **⚡ Ключевых сдвигов** | **0** | Критических событий нет |
-| **📈 Анализированных событий** | **116** | Недельная выборка |
-| **🔬 Размер выборки (байесовский)** | **112** | Пары «ось-сигнал» |
+| **📈 Анализированных событий** | **139** | Недельная выборка |
+| **🔬 Размер выборки (байесовский)** | **117** | Пары «ось-сигнал» |
 
 </div>
 
@@ -33,10 +33,10 @@
 ```mermaid
 xychart-beta
     title "🟢 Человечество (столбики) vs 🔴 ИИ (линия) | История"
-    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12", "20/12"]
     y-axis "Оценка" 0.400 --> 0.881
-    bar [0.811, 0.718, 0.652, 0.568, 0.726]
-    line [0.814, 0.831, 0.562, 0.572, 0.551]
+    bar [0.811, 0.718, 0.652, 0.568, 0.726, 0.693]
+    line [0.814, 0.831, 0.562, 0.572, 0.551, 0.537]
 ```
 
 #### 📉 Динамика Индекса разрыва (Человечество минус ИИ)
@@ -44,9 +44,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Индекс разрыва | Положительный = Человечество впереди, Отрицательный = ИИ впереди"
-    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12"]
+    x-axis ["15/11", "22/11", "29/11", "06/12", "13/12", "20/12"]
     y-axis "Разрыв" -0.163 --> 0.250
-    line [-0.003, -0.113, 0.090, -0.005, 0.175]
+    line [-0.003, -0.113, 0.090, -0.005, 0.175, 0.157]
 ```
 
 #### 📅 Ежедневная траектория разрыва
@@ -54,15 +54,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Ежедневный разрыв | Положительный = Человечество впереди, Отрицательный = ИИ впереди"
-    x-axis ["11/12", "12/12", "13/12", "14/12 ●", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12"]
+    x-axis ["12/12", "13/12", "14/12 ●", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●"]
     y-axis "Разрыв" -0.154 --> 0.275
-    line [0.115, 0.175, 0.175, 0.175, -0.006, -0.054, 0.030, 0.144, 0.144, 0.144]
+    line [0.175, 0.175, 0.175, -0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157]
 ```
 
 > ● = итог недели (FINAL, закрытая неделя); остальные точки — накопление (INTERIM). Смена недели между соседними датами не является суточным изменением.
 
 | Дата | Неделя | ИИ | Человечество | Разрыв | CI95 | Элементов | Выборка | Тип |
 |---|---|---|---|---|---|---|---|---|
+| 21/12 | 14/12–20/12 | 0.537 | 0.693 | +0.157 | [−0.316, +0.635] | 139 | 117 | ФИНАЛЬНЫЙ ● |
 | 20/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | ПРОМЕЖУТОЧНЫЙ |
 | 19/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | ПРОМЕЖУТОЧНЫЙ |
 | 18/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 117 | 112 | ПРОМЕЖУТОЧНЫЙ |
@@ -72,20 +73,17 @@ xychart-beta
 | 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | ФИНАЛЬНЫЙ ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | ПРОМЕЖУТОЧНЫЙ |
 | 12/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | ПРОМЕЖУТОЧНЫЙ |
-| 11/12 | 07/12–13/12 | 0.548 | 0.663 | +0.115 | [−0.440, +0.735] | 110 | 103 | ПРОМЕЖУТОЧНЫЙ |
 
 #### 📚 История протоколов
 
 | Неделя | ИИ | Человечество | Разрыв | CI95 | Элементов | Выборка | Тип |
 |---|---|---|---|---|---|---|---|
+| 20/12 | 0.537 | 0.693 | +0.157 | [−0.316, +0.635] | 139 | 117 | ФИНАЛЬНЫЙ |
 | 13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | ФИНАЛЬНЫЙ |
 | 06/12 | 0.572 | 0.568 | −0.005 | [−0.475, +0.518] | 196 | 127 | ФИНАЛЬНЫЙ |
 | 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | ФИНАЛЬНЫЙ |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | ФИНАЛЬНЫЙ |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | ФИНАЛЬНЫЙ |
-
-> 📌 Промежуточный протокол (справочно, не на графике): 20/12 — ИИ 0.550 · Человечество 0.695 · Разрыв +0.144 · 116 / 112 items.
-> Последняя точка — ПРОМЕЖУТОЧНАЯ, будет заменена ФИНАЛЬНОЙ в понедельник.
 
 ---
 
@@ -95,11 +93,83 @@ xychart-beta
 
 ### 🧠 Ведущие Лаборатории ИИ
 
+**Nvidia — 2026-12-21**
+
+> NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use
+
+— *[arXiv cs.AI](https://arxiv.org/abs/2612.29645)*
+
+**OpenAI — 2026-12-21**
+
+> GPT-Ada helps physicists make progress on decades-old problems
+
+— *[OpenAI Blog](https://openai.com/index/gpt-ada-physics)*
+
+**OpenAI — 2026-12-21**
+
+> Introducing OpenAI Voyager
+
+— *[OpenAI Blog](https://openai.com/index/voyager)*
+
+**Alibaba Qwen — 2026-12-18**
+
+> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+
+— *[Hugging Face Blog](https://huggingface.co/blog/qwen4-harness-adapters)*
+
+**Nvidia — 2026-12-18**
+
+> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+
+— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)*
+
+**Meta — 2026-12-18**
+
+> Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future
+
+— *[Meta AI Blog](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)*
+
+**OpenAI — 2026-12-18**
+
+> Introducing GPT-Live-1.2 with full-duplex video
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
+
+**OpenAI — 2026-12-18**
+
+> How a small wealth firm puts ChatGPT, Codex, and dots to work
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/abundance-wealth-counselors)*
+
+**OpenAI — 2026-12-18**
+
+> How we built Intelligent UI in ChatGPT
+
+— *[OpenAI Blog](https://openai.com/index/how-we-built-intelligent-ui)*
+
 **Claude — 2026-12-18**
 
 > STAT+: Claude ‘conjectures’ some very weird biology
 
 — *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
+
+**Mistral AI — 2026-12-17**
+
+> Mistral 5. Nano and Flash
+
+— *[Mistral AI](https://mistral.ai/news/mistral-5/)*
+
+**Google — 2026-12-16**
+
+> Advancing frontier cyber defense with Gemini Titanium
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)*
+
+**Google — 2026-12-16**
+
+> Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)*
 
 **OpenAI — 2026-12-16**
 
@@ -112,80 +182,6 @@ xychart-beta
 > NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
 
 — *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)*
-
-**Google — 2026-12-15**
-
-> Gemini Decision 2: A frontier decision model
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)*
-
-**Google — 2026-12-15**
-
-> How Gemini 4 is helping scientists accelerate their research
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)*
-
-**Claude — 2026-12-15**
-
-> Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
-
-— *[Anthropic News](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)*
-
-**OpenAI — 2026-12-14**
-
-> OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-
-— *[OpenAI Blog](https://openai.com/index/norad-tracks-santa-2026)*
-
-**OpenAI — 2026-12-11**
-
-> Introducing GPT‑6.3 Astra
-
-— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-3-astra)*
-
-**OpenAI — 2026-12-11**
-
-> How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/mozilla-firefox-security)*
-
-**Google — 2026-12-10**
-
-> Training the next Olmo with Google Cloud TPUs
-
-— *[Hugging Face Blog](https://huggingface.co/blog/allenai/google-cloud-neurips)*
-
-**Google — 2026-12-10**
-
-> AlphaFold Kinome: Mapping the internal wiring of the cell
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)*
-
-**Nvidia — 2026-12-09**
-
-> What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
-
-— *[Hugging Face Blog](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)*
-
-**OpenAI — 2026-12-09**
-
-> OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
-
-— *[OpenAI Blog](https://openai.com/index/violence-interventions-in-chatgpt)*
-
-**OpenAI — 2026-12-09**
-
-> How Mazda and OpenAI are rethinking automotive design with Astra
-
-— *[OpenAI Blog](https://openai.com/index/mazda-openai-automotive-design-astra)*
-
-### 💼 Инвесторы и техлидеры
-
-**Bill Gates (Gates Foundation) — 2026-12-09**
-
-> 🔞 New Year, New Age Gates | EFFector 38.22
-
-— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822)*
 
 ## Что это
 
