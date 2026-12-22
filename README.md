@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 21, 2026  
-**Baseline:** Updated on December 21, 2026 — based on 139 items (sample size: 117).
+**Updated:** December 22, 2026  
+**Baseline:** Updated on December 22, 2026 — based on 35 items (sample size: 29).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-21) | Status |
+| Metric | Value (12-22) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.693** | Current value |
-| **🔴 AI Score** | 🤖 **0.537** | Current value |
-| **⚖️ Gap Index** | ⚖️ **+0.157** | Humanity is ahead |
-| **📊 CI95** | **[−0.316, +0.635]** | Inconclusive |
-| **⚡ Threshold Shifts** | **0** | No critical events |
-| **📈 Items Analyzed** | **139** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **117** | Axis-signal pairs |
+| **🟢 Humanity Score** | 🌐 **0.441** | Current value |
+| **🔴 AI Score** | 🤖 **0.582** | Current value |
+| **⚖️ Gap Index** | ⚖️ **−0.141** | AI is ahead |
+| **📊 CI95** | **[−0.721, +0.537]** | Inconclusive |
+| **⚡ Threshold Shifts** | **1** | Critical events detected |
+| **📈 Items Analyzed** | **35** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **29** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["12/12", "13/12", "14/12 ●", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●"]
-    y-axis "Gap" -0.154 --> 0.275
-    line [0.175, 0.175, 0.175, -0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157]
+    x-axis ["13/12", "14/12 ●", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12"]
+    y-axis "Gap" -0.241 --> 0.275
+    line [0.175, 0.175, -0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | INTERIM |
 | 21/12 | 14/12–20/12 | 0.537 | 0.693 | +0.157 | [−0.316, +0.635] | 139 | 117 | FINAL ● |
 | 20/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | INTERIM |
 | 19/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | INTERIM |
 | 14/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 164 | 164 | FINAL ● |
 | 13/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | INTERIM |
-| 12/12 | 07/12–13/12 | 0.551 | 0.726 | +0.175 | [−0.358, +0.773] | 149 | 164 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -85,6 +85,9 @@ xychart-beta
 | 29/11 | 0.562 | 0.652 | +0.090 | [−0.371, +0.601] | 119 | 112 | FINAL |
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
+
+> 📌 Interim (reference, not on chart): 22/12 — AI 0.582 · Humanity 0.441 · Gap −0.141 · 35 / 29 items.
+> Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
 
@@ -154,6 +157,12 @@ xychart-beta
 
 — *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
 
+**Google — 2026-12-17**
+
+> Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
+
+— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)*
+
 **Mistral AI — 2026-12-17**
 
 > Mistral 5. Nano and Flash
@@ -177,12 +186,6 @@ xychart-beta
 > Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
 
 — *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer)*
-
-**Nvidia — 2026-12-15**
-
-> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
-
-— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)*
 
 ## What is this
 
