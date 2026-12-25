@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 24, 2026  
-**Baseline:** Updated on December 24, 2026 — based on 76 items (sample size: 98).
+**Updated:** December 25, 2026  
+**Baseline:** Updated on December 25, 2026 — based on 104 items (sample size: 109).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-24) | Status |
+| Metric | Value (12-25) | Status |
 |:---|:---:|:---:|
 | **🟢 Humanity Score** | 🌐 **0.642** | Current value |
-| **🔴 AI Score** | 🤖 **0.583** | Current value |
-| **⚖️ Gap Index** | ⚖️ **+0.059** | Humanity is ahead |
-| **📊 CI95** | **[−0.453, +0.686]** | Inconclusive |
+| **🔴 AI Score** | 🤖 **0.591** | Current value |
+| **⚖️ Gap Index** | ⚖️ **+0.051** | Humanity is ahead |
+| **📊 CI95** | **[−0.393, +0.558]** | Inconclusive |
 | **⚡ Threshold Shifts** | **6** | Critical events detected |
-| **📈 Items Analyzed** | **76** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **98** | Axis-signal pairs |
+| **📈 Items Analyzed** | **104** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **109** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12"]
+    x-axis ["16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12", "25/12"]
     y-axis "Gap" -0.241 --> 0.257
-    line [-0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059]
+    line [-0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059, 0.051]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 25/12 | 21/12–27/12 | 0.591 | 0.642 | +0.051 | [−0.393, +0.558] | 104 | 109 | INTERIM |
 | 24/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | INTERIM |
 | 23/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | INTERIM |
 | 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 18/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 117 | 112 | INTERIM |
 | 17/12 | 14/12–20/12 | 0.548 | 0.579 | +0.030 | [−0.567, +0.682] | 77 | 52 | INTERIM |
 | 16/12 | 14/12–20/12 | 0.556 | 0.502 | −0.054 | [−0.941, +0.884] | 41 | 9 | INTERIM |
-| 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -86,7 +86,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 24/12 — AI 0.583 · Humanity 0.642 · Gap +0.059 · 76 / 98 items.
+> 📌 Interim (reference, not on chart): 25/12 — AI 0.591 · Humanity 0.642 · Gap +0.051 · 104 / 109 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -102,6 +102,48 @@ xychart-beta
 > ‘Everybody could become a PI’: Google research chief on how AI is changing science
 
 — *[Nature](https://www.nature.com/articles/d41586-026-04157-x)*
+
+**Mistral AI — 2026-12-22**
+
+> Mistral Discovery: Frontier AI in the hands of scientists
+
+— *[Mistral AI](https://mistral.ai/news/mistral-discovery/)*
+
+**OpenAI — 2026-12-22**
+
+> An update on OpenAI’s approach to safety cases
+
+— *[OpenAI Blog](https://openai.com/index/openai-safety-cases-update)*
+
+**OpenAI — 2026-12-22**
+
+> The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+
+— *[OpenAI Blog](https://openai.com/index/chatgpt-financial-services-updates)*
+
+**OpenAI — 2026-12-22**
+
+> Opening an OpenAI Office in Canada
+
+— *[OpenAI Blog](https://openai.com/index/opening-an-openai-office-in-canada)*
+
+**Claude — 2026-12-21**
+
+> Updating Claude’s constitution
+
+— *[Anthropic News](https://www.anthropic.com/news/updating-claudes-constitution)*
+
+**OpenAI — 2026-12-21**
+
+> Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)*
+
+**OpenAI — 2026-12-21**
+
+> Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-cyber)*
 
 **Nvidia — 2026-12-21**
 
@@ -144,48 +186,6 @@ xychart-beta
 > Introducing GPT-Live-1.2 with full-duplex video
 
 — *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
-
-**OpenAI — 2026-12-18**
-
-> How a small wealth firm puts ChatGPT, Codex, and dots to work
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/abundance-wealth-counselors)*
-
-**OpenAI — 2026-12-18**
-
-> How we built Intelligent UI in ChatGPT
-
-— *[OpenAI Blog](https://openai.com/index/how-we-built-intelligent-ui)*
-
-**Claude — 2026-12-18**
-
-> STAT+: Claude ‘conjectures’ some very weird biology
-
-— *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
-
-**Google — 2026-12-17**
-
-> Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
-
-— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)*
-
-**Mistral AI — 2026-12-17**
-
-> Mistral 5. Nano and Flash
-
-— *[Mistral AI](https://mistral.ai/news/mistral-5/)*
-
-**Google — 2026-12-16**
-
-> Advancing frontier cyber defense with Gemini Titanium
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)*
-
-**Google — 2026-12-16**
-
-> Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)*
 
 ## What is this
 

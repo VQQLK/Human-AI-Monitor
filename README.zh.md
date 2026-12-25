@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月24日  
-**基线：** 2026年12月24日更新 — 基于 76 个项目（样本量：98）。
+**更新:** 2026年12月25日  
+**基线：** 2026年12月25日更新 — 基于 104 个项目（样本量：109）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-24) | 状态 |
+| 指标 | 数值 (12-25) | 状态 |
 |:---|:---:|:---:|
 | **🟢 人类得分** | 🌐 **0.642** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.583** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **+0.059** | 人类领先 |
-| **📊 CI95** | **[−0.453, +0.686]** | 不确定 |
+| **🔴 人工智能得分** | 🤖 **0.591** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **+0.051** | 人类领先 |
+| **📊 CI95** | **[−0.393, +0.558]** | 不确定 |
 | **⚡ 阈值变化** | **6** | 检测到关键事件 |
-| **📈 分析项目** | **76** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **98** | 轴-信号对 |
+| **📈 分析项目** | **104** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **109** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12"]
+    x-axis ["16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12", "25/12"]
     y-axis "差距" -0.241 --> 0.257
-    line [-0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059]
+    line [-0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059, 0.051]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 25/12 | 21/12–27/12 | 0.591 | 0.642 | +0.051 | [−0.393, +0.558] | 104 | 109 | 临时版 |
 | 24/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | 临时版 |
 | 23/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | 临时版 |
 | 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | 临时版 |
@@ -74,7 +75,6 @@ xychart-beta
 | 18/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 117 | 112 | 临时版 |
 | 17/12 | 14/12–20/12 | 0.548 | 0.579 | +0.030 | [−0.567, +0.682] | 77 | 52 | 临时版 |
 | 16/12 | 14/12–20/12 | 0.556 | 0.502 | −0.054 | [−0.941, +0.884] | 41 | 9 | 临时版 |
-| 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | 临时版 |
 
 #### 📚 协议历史
 
@@ -87,7 +87,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：24/12 — AI 0.583 · 人类 0.642 · 差距 +0.059 · 76 / 98 items.
+> 📌 临时协议（仅供参考，不在图表上）：25/12 — AI 0.591 · 人类 0.642 · 差距 +0.051 · 104 / 109 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -103,6 +103,48 @@ xychart-beta
 > ‘Everybody could become a PI’: Google research chief on how AI is changing science
 
 — *[Nature](https://www.nature.com/articles/d41586-026-04157-x)*
+
+**Mistral AI — 2026-12-22**
+
+> Mistral Discovery: Frontier AI in the hands of scientists
+
+— *[Mistral AI](https://mistral.ai/news/mistral-discovery/)*
+
+**OpenAI — 2026-12-22**
+
+> An update on OpenAI’s approach to safety cases
+
+— *[OpenAI Blog](https://openai.com/index/openai-safety-cases-update)*
+
+**OpenAI — 2026-12-22**
+
+> The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+
+— *[OpenAI Blog](https://openai.com/index/chatgpt-financial-services-updates)*
+
+**OpenAI — 2026-12-22**
+
+> Opening an OpenAI Office in Canada
+
+— *[OpenAI Blog](https://openai.com/index/opening-an-openai-office-in-canada)*
+
+**Claude — 2026-12-21**
+
+> Updating Claude’s constitution
+
+— *[Anthropic News](https://www.anthropic.com/news/updating-claudes-constitution)*
+
+**OpenAI — 2026-12-21**
+
+> Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)*
+
+**OpenAI — 2026-12-21**
+
+> Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-cyber)*
 
 **Nvidia — 2026-12-21**
 
@@ -145,48 +187,6 @@ xychart-beta
 > Introducing GPT-Live-1.2 with full-duplex video
 
 — *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
-
-**OpenAI — 2026-12-18**
-
-> How a small wealth firm puts ChatGPT, Codex, and dots to work
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/abundance-wealth-counselors)*
-
-**OpenAI — 2026-12-18**
-
-> How we built Intelligent UI in ChatGPT
-
-— *[OpenAI Blog](https://openai.com/index/how-we-built-intelligent-ui)*
-
-**Claude — 2026-12-18**
-
-> STAT+: Claude ‘conjectures’ some very weird biology
-
-— *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
-
-**Google — 2026-12-17**
-
-> Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
-
-— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)*
-
-**Mistral AI — 2026-12-17**
-
-> Mistral 5. Nano and Flash
-
-— *[Mistral AI](https://mistral.ai/news/mistral-5/)*
-
-**Google — 2026-12-16**
-
-> Advancing frontier cyber defense with Gemini Titanium
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)*
-
-**Google — 2026-12-16**
-
-> Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)*
 
 ## 这是什么
 

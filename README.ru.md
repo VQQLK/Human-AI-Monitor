@@ -7,22 +7,22 @@
 
 ## 📊 Текущее состояние развития
 
-**Обновлено:** 24 декабря 2026  
-**Базовая линия:** Обновлено 24 декабря 2026 — на основе 76 элементов (размер выборки: 98).
+**Обновлено:** 25 декабря 2026  
+**Базовая линия:** Обновлено 25 декабря 2026 — на основе 104 элементов (размер выборки: 109).
 
 ### 🌍 Индекс разрыва Human–AI (Достижения vs Прогресс)
 
 <div align="center">
 
-| Метрика | Значение (24.12) | Статус |
+| Метрика | Значение (25.12) | Статус |
 |:---|:---:|:---:|
 | **🟢 Оценка Человечества** | 🌐 **0.642** | Текущее значение |
-| **🔴 Оценка ИИ** | 🤖 **0.583** | Текущее значение |
-| **⚖️ Индекс разрыва** | ⚖️ **+0.059** | Человечество впереди |
-| **📊 CI95** | **[−0.453, +0.686]** | Неопределённо |
+| **🔴 Оценка ИИ** | 🤖 **0.591** | Текущее значение |
+| **⚖️ Индекс разрыва** | ⚖️ **+0.051** | Человечество впереди |
+| **📊 CI95** | **[−0.393, +0.558]** | Неопределённо |
 | **⚡ Ключевых сдвигов** | **6** | Обнаружены критические события |
-| **📈 Анализированных событий** | **76** | Недельная выборка |
-| **🔬 Размер выборки (байесовский)** | **98** | Пары «ось-сигнал» |
+| **📈 Анализированных событий** | **104** | Недельная выборка |
+| **🔬 Размер выборки (байесовский)** | **109** | Пары «ось-сигнал» |
 
 </div>
 
@@ -54,15 +54,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Ежедневный разрыв | Положительный = Человечество впереди, Отрицательный = ИИ впереди"
-    x-axis ["15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12"]
+    x-axis ["16/12", "17/12", "18/12", "19/12", "20/12", "21/12 ●", "22/12", "23/12", "24/12", "25/12"]
     y-axis "Разрыв" -0.241 --> 0.257
-    line [-0.006, -0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059]
+    line [-0.054, 0.030, 0.144, 0.144, 0.144, 0.157, -0.141, 0.059, 0.059, 0.051]
 ```
 
 > ● = итог недели (FINAL, закрытая неделя); остальные точки — накопление (INTERIM). Смена недели между соседними датами не является суточным изменением.
 
 | Дата | Неделя | ИИ | Человечество | Разрыв | CI95 | Элементов | Выборка | Тип |
 |---|---|---|---|---|---|---|---|---|
+| 25/12 | 21/12–27/12 | 0.591 | 0.642 | +0.051 | [−0.393, +0.558] | 104 | 109 | ПРОМЕЖУТОЧНЫЙ |
 | 24/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | ПРОМЕЖУТОЧНЫЙ |
 | 23/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | ПРОМЕЖУТОЧНЫЙ |
 | 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | ПРОМЕЖУТОЧНЫЙ |
@@ -72,7 +73,6 @@ xychart-beta
 | 18/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 117 | 112 | ПРОМЕЖУТОЧНЫЙ |
 | 17/12 | 14/12–20/12 | 0.548 | 0.579 | +0.030 | [−0.567, +0.682] | 77 | 52 | ПРОМЕЖУТОЧНЫЙ |
 | 16/12 | 14/12–20/12 | 0.556 | 0.502 | −0.054 | [−0.941, +0.884] | 41 | 9 | ПРОМЕЖУТОЧНЫЙ |
-| 15/12 | 14/12–20/12 | 0.507 | 0.502 | −0.006 | [−0.921, +0.926] | 4 | 2 | ПРОМЕЖУТОЧНЫЙ |
 
 #### 📚 История протоколов
 
@@ -85,7 +85,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | ФИНАЛЬНЫЙ |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | ФИНАЛЬНЫЙ |
 
-> 📌 Промежуточный протокол (справочно, не на графике): 24/12 — ИИ 0.583 · Человечество 0.642 · Разрыв +0.059 · 76 / 98 items.
+> 📌 Промежуточный протокол (справочно, не на графике): 25/12 — ИИ 0.591 · Человечество 0.642 · Разрыв +0.051 · 104 / 109 items.
 > Последняя точка — ПРОМЕЖУТОЧНАЯ, будет заменена ФИНАЛЬНОЙ в понедельник.
 
 ---
@@ -101,6 +101,48 @@ xychart-beta
 > ‘Everybody could become a PI’: Google research chief on how AI is changing science
 
 — *[Nature](https://www.nature.com/articles/d41586-026-04157-x)*
+
+**Mistral AI — 2026-12-22**
+
+> Mistral Discovery: Frontier AI in the hands of scientists
+
+— *[Mistral AI](https://mistral.ai/news/mistral-discovery/)*
+
+**OpenAI — 2026-12-22**
+
+> An update on OpenAI’s approach to safety cases
+
+— *[OpenAI Blog](https://openai.com/index/openai-safety-cases-update)*
+
+**OpenAI — 2026-12-22**
+
+> The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+
+— *[OpenAI Blog](https://openai.com/index/chatgpt-financial-services-updates)*
+
+**OpenAI — 2026-12-22**
+
+> Opening an OpenAI Office in Canada
+
+— *[OpenAI Blog](https://openai.com/index/opening-an-openai-office-in-canada)*
+
+**Claude — 2026-12-21**
+
+> Updating Claude’s constitution
+
+— *[Anthropic News](https://www.anthropic.com/news/updating-claudes-constitution)*
+
+**OpenAI — 2026-12-21**
+
+> Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+
+— *[OpenAI Blog](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)*
+
+**OpenAI — 2026-12-21**
+
+> Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+— *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-cyber)*
 
 **Nvidia — 2026-12-21**
 
@@ -143,48 +185,6 @@ xychart-beta
 > Introducing GPT-Live-1.2 with full-duplex video
 
 — *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
-
-**OpenAI — 2026-12-18**
-
-> How a small wealth firm puts ChatGPT, Codex, and dots to work
-
-— *[OpenAI Blog](https://openai.com/business/customer-stories/abundance-wealth-counselors)*
-
-**OpenAI — 2026-12-18**
-
-> How we built Intelligent UI in ChatGPT
-
-— *[OpenAI Blog](https://openai.com/index/how-we-built-intelligent-ui)*
-
-**Claude — 2026-12-18**
-
-> STAT+: Claude ‘conjectures’ some very weird biology
-
-— *[STAT News](https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss)*
-
-**Google — 2026-12-17**
-
-> Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
-
-— *[EFF (Electronic Frontier Foundation)](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)*
-
-**Mistral AI — 2026-12-17**
-
-> Mistral 5. Nano and Flash
-
-— *[Mistral AI](https://mistral.ai/news/mistral-5/)*
-
-**Google — 2026-12-16**
-
-> Advancing frontier cyber defense with Gemini Titanium
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)*
-
-**Google — 2026-12-16**
-
-> Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
-
-— *[Google DeepMind Blog](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)*
 
 ## Что это
 
