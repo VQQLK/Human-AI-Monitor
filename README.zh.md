@@ -9,22 +9,22 @@
 
 ## 📊 当前状态
 
-**更新:** 2026年12月29日  
-**基线：** 2026年12月29日更新 — 基于 0 个项目（样本量：0）。
+**更新:** 2026年12月30日  
+**基线：** 2026年12月30日更新 — 基于 19 个项目（样本量：3）。
 
 ### 🌍 人类–人工智能差距指数（成就 vs 进步）
 
 <div align="center">
 
-| 指标 | 数值 (12-29) | 状态 |
+| 指标 | 数值 (12-30) | 状态 |
 |:---|:---:|:---:|
-| **🟢 人类得分** | 🌐 **0.495** | 当前值 |
-| **🔴 人工智能得分** | 🤖 **0.499** | 当前值 |
-| **⚖️ 差距指数** | ⚖️ **−0.004** | 均衡 |
-| **📊 CI95** | **[−0.921, +0.925]** | 不确定 |
+| **🟢 人类得分** | 🌐 **0.494** | 当前值 |
+| **🔴 人工智能得分** | 🤖 **0.548** | 当前值 |
+| **⚖️ 差距指数** | ⚖️ **−0.054** | 人工智能领先 |
+| **📊 CI95** | **[−0.826, +0.757]** | 不确定 |
 | **⚡ 阈值变化** | **0** | 无关键事件 |
-| **📈 分析项目** | **0** | 每周样本 |
-| **🔬 样本量（贝叶斯）** | **0** | 轴-信号对 |
+| **📈 分析项目** | **19** | 每周样本 |
+| **🔬 样本量（贝叶斯）** | **3** | 轴-信号对 |
 
 </div>
 
@@ -56,15 +56,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "每日差距 | 正值 = 人类领先，负值 = 人工智能领先"
-    x-axis ["20/12", "21/12 ●", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12 ●", "29/12"]
+    x-axis ["21/12 ●", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12 ●", "29/12", "30/12"]
     y-axis "差距" -0.241 --> 0.257
-    line [0.144, 0.157, -0.141, 0.059, 0.059, 0.051, 0.019, 0.033, 0.033, -0.004]
+    line [0.157, -0.141, 0.059, 0.059, 0.051, 0.019, 0.033, 0.033, -0.004, -0.054]
 ```
 
 > ● = 周终值（FINAL，已结束的周）；其余点为临时累积（INTERIM）。相邻日期之间的周切换不是单日变化。
 
 | 日期 | 周 | AI | 人类 | 差距 | CI95 | 项目 | 样本 | 类型 |
 |---|---|---|---|---|---|---|---|---|
+| 30/12 | 28/12–03/01 | 0.548 | 0.494 | −0.054 | [−0.826, +0.757] | 19 | 3 | 临时版 |
 | 29/12 | 28/12–03/01 | 0.499 | 0.495 | −0.004 | [−0.921, +0.925] | 0 | 0 | 临时版 |
 | 28/12 | 21/12–27/12 | 0.587 | 0.620 | +0.033 | [−0.388, +0.522] | 184 | 217 | 最终版 ● |
 | 27/12 | 21/12–27/12 | 0.587 | 0.620 | +0.033 | [−0.388, +0.522] | 184 | 217 | 临时版 |
@@ -74,7 +75,6 @@ xychart-beta
 | 23/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | 临时版 |
 | 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | 临时版 |
 | 21/12 | 14/12–20/12 | 0.537 | 0.693 | +0.157 | [−0.316, +0.635] | 139 | 117 | 最终版 ● |
-| 20/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | 临时版 |
 
 #### 📚 协议历史
 
@@ -88,7 +88,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | 最终版 |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | 最终版 |
 
-> 📌 临时协议（仅供参考，不在图表上）：29/12 — AI 0.499 · 人类 0.495 · 差距 −0.004 · 0 / 0 items.
+> 📌 临时协议（仅供参考，不在图表上）：30/12 — AI 0.548 · 人类 0.494 · 差距 −0.054 · 19 / 3 items.
 > 最后一点为临时版，将于周一替换为最终版。
 
 ---
@@ -98,6 +98,48 @@ xychart-beta
 ## 声音
 
 ### 🧠 前沿实验室
+
+**Google — 2026-12-30**
+
+> Google pulls yet another Pixel AI feature that it hyped at launch
+
+— *[The Verge — AI](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)*
+
+**Nvidia — 2026-12-30**
+
+> Nvidia funded an explosion of AI companies — now it might leave them hanging
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)*
+
+**Google — 2026-12-30**
+
+> Google’s Gemini AI code breach is being investigated by the FBI
+
+— *[The Verge — AI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)*
+
+**Claude — 2026-12-29**
+
+> Anthropic removes Claude feature that silently scanned your devices
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)*
+
+**Claude — 2026-12-29**
+
+> Claude’s office suite is a logical step toward workplace slopification
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)*
+
+**Meta — 2026-12-29**
+
+> Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)*
+
+**Google — 2026-12-27**
+
+> Dedicated cryptanalysis safeguards for Gemini
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)*
 
 **Google — 2026-12-23**
 
@@ -146,48 +188,6 @@ xychart-beta
 > Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 — *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-cyber)*
-
-**Nvidia — 2026-12-21**
-
-> NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use
-
-— *[arXiv cs.AI](https://arxiv.org/abs/2612.29645)*
-
-**OpenAI — 2026-12-21**
-
-> GPT-Ada helps physicists make progress on decades-old problems
-
-— *[OpenAI Blog](https://openai.com/index/gpt-ada-physics)*
-
-**OpenAI — 2026-12-21**
-
-> Introducing OpenAI Voyager
-
-— *[OpenAI Blog](https://openai.com/index/voyager)*
-
-**Alibaba Qwen — 2026-12-18**
-
-> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-
-— *[Hugging Face Blog](https://huggingface.co/blog/qwen4-harness-adapters)*
-
-**Nvidia — 2026-12-18**
-
-> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
-
-— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)*
-
-**Meta — 2026-12-18**
-
-> Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future
-
-— *[Meta AI Blog](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)*
-
-**OpenAI — 2026-12-18**
-
-> Introducing GPT-Live-1.2 with full-duplex video
-
-— *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
 
 ## 这是什么
 

@@ -8,22 +8,22 @@ and Humanity.**
 
 ## 📊 Current State of Development
 
-**Updated:** December 29, 2026  
-**Baseline:** Updated on December 29, 2026 — based on 0 items (sample size: 0).
+**Updated:** December 30, 2026  
+**Baseline:** Updated on December 30, 2026 — based on 19 items (sample size: 3).
 
 ### 🌍 Human–AI Gap Index (Achievements vs Progress)
 
 <div align="center">
 
-| Metric | Value (12-29) | Status |
+| Metric | Value (12-30) | Status |
 |:---|:---:|:---:|
-| **🟢 Humanity Score** | 🌐 **0.495** | Current value |
-| **🔴 AI Score** | 🤖 **0.499** | Current value |
-| **⚖️ Gap Index** | ⚖️ **−0.004** | Balanced |
-| **📊 CI95** | **[−0.921, +0.925]** | Inconclusive |
+| **🟢 Humanity Score** | 🌐 **0.494** | Current value |
+| **🔴 AI Score** | 🤖 **0.548** | Current value |
+| **⚖️ Gap Index** | ⚖️ **−0.054** | AI is ahead |
+| **📊 CI95** | **[−0.826, +0.757]** | Inconclusive |
 | **⚡ Threshold Shifts** | **0** | No critical events |
-| **📈 Items Analyzed** | **0** | Weekly sample |
-| **🔬 Sample Size (Bayesian)** | **0** | Axis-signal pairs |
+| **📈 Items Analyzed** | **19** | Weekly sample |
+| **🔬 Sample Size (Bayesian)** | **3** | Axis-signal pairs |
 
 </div>
 
@@ -55,15 +55,16 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Daily Gap | Positive = Humanity leading, Negative = AI leading"
-    x-axis ["20/12", "21/12 ●", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12 ●", "29/12"]
+    x-axis ["21/12 ●", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12 ●", "29/12", "30/12"]
     y-axis "Gap" -0.241 --> 0.257
-    line [0.144, 0.157, -0.141, 0.059, 0.059, 0.051, 0.019, 0.033, 0.033, -0.004]
+    line [0.157, -0.141, 0.059, 0.059, 0.051, 0.019, 0.033, 0.033, -0.004, -0.054]
 ```
 
 > ● = weekly FINAL (closed week); other points — INTERIM accumulation. A week change between adjacent dates is not a daily move.
 
 | Date | Week | AI | Humanity | Gap | CI95 | Items | Sample | Type |
 |---|---|---|---|---|---|---|---|---|
+| 30/12 | 28/12–03/01 | 0.548 | 0.494 | −0.054 | [−0.826, +0.757] | 19 | 3 | INTERIM |
 | 29/12 | 28/12–03/01 | 0.499 | 0.495 | −0.004 | [−0.921, +0.925] | 0 | 0 | INTERIM |
 | 28/12 | 21/12–27/12 | 0.587 | 0.620 | +0.033 | [−0.388, +0.522] | 184 | 217 | FINAL ● |
 | 27/12 | 21/12–27/12 | 0.587 | 0.620 | +0.033 | [−0.388, +0.522] | 184 | 217 | INTERIM |
@@ -73,7 +74,6 @@ xychart-beta
 | 23/12 | 21/12–27/12 | 0.583 | 0.642 | +0.059 | [−0.453, +0.686] | 76 | 98 | INTERIM |
 | 22/12 | 21/12–27/12 | 0.582 | 0.441 | −0.141 | [−0.721, +0.537] | 35 | 29 | INTERIM |
 | 21/12 | 14/12–20/12 | 0.537 | 0.693 | +0.157 | [−0.316, +0.635] | 139 | 117 | FINAL ● |
-| 20/12 | 14/12–20/12 | 0.550 | 0.695 | +0.144 | [−0.407, +0.759] | 116 | 112 | INTERIM |
 
 #### 📚 Historical Protocols
 
@@ -87,7 +87,7 @@ xychart-beta
 | 22/11 | 0.831 | 0.718 | −0.113 | [−0.314, +0.165] | 599 | 422 | FINAL |
 | 15/11 | 0.814 | 0.811 | −0.003 | [−0.219, +0.363] | 889 | 652 | FINAL |
 
-> 📌 Interim (reference, not on chart): 29/12 — AI 0.499 · Humanity 0.495 · Gap −0.004 · 0 / 0 items.
+> 📌 Interim (reference, not on chart): 30/12 — AI 0.548 · Humanity 0.494 · Gap −0.054 · 19 / 3 items.
 > Last point is INTERIM — will be replaced by FINAL on Monday.
 
 ---
@@ -97,6 +97,48 @@ xychart-beta
 ## Voices
 
 ### 🧠 Frontier Labs
+
+**Google — 2026-12-30**
+
+> Google pulls yet another Pixel AI feature that it hyped at launch
+
+— *[The Verge — AI](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)*
+
+**Nvidia — 2026-12-30**
+
+> Nvidia funded an explosion of AI companies — now it might leave them hanging
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)*
+
+**Google — 2026-12-30**
+
+> Google’s Gemini AI code breach is being investigated by the FBI
+
+— *[The Verge — AI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)*
+
+**Claude — 2026-12-29**
+
+> Anthropic removes Claude feature that silently scanned your devices
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)*
+
+**Claude — 2026-12-29**
+
+> Claude’s office suite is a logical step toward workplace slopification
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)*
+
+**Meta — 2026-12-29**
+
+> Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+
+— *[The Verge — AI](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)*
+
+**Google — 2026-12-27**
+
+> Dedicated cryptanalysis safeguards for Gemini
+
+— *[Google DeepMind Blog](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)*
 
 **Google — 2026-12-23**
 
@@ -145,48 +187,6 @@ xychart-beta
 > Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 — *[OpenAI Blog](https://openai.com/index/introducing-gpt-6-2-cyber)*
-
-**Nvidia — 2026-12-21**
-
-> NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use
-
-— *[arXiv cs.AI](https://arxiv.org/abs/2612.29645)*
-
-**OpenAI — 2026-12-21**
-
-> GPT-Ada helps physicists make progress on decades-old problems
-
-— *[OpenAI Blog](https://openai.com/index/gpt-ada-physics)*
-
-**OpenAI — 2026-12-21**
-
-> Introducing OpenAI Voyager
-
-— *[OpenAI Blog](https://openai.com/index/voyager)*
-
-**Alibaba Qwen — 2026-12-18**
-
-> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-
-— *[Hugging Face Blog](https://huggingface.co/blog/qwen4-harness-adapters)*
-
-**Nvidia — 2026-12-18**
-
-> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
-
-— *[Hugging Face Blog](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)*
-
-**Meta — 2026-12-18**
-
-> Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future
-
-— *[Meta AI Blog](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)*
-
-**OpenAI — 2026-12-18**
-
-> Introducing GPT-Live-1.2 with full-duplex video
-
-— *[OpenAI Blog](https://openai.com/index/introducing-gpt-live-1-2)*
 
 ## What is this
 
